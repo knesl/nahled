@@ -1,0 +1,55 @@
+
+:root[data-barva="medova"] { --akcent: #F2B84B; --akcent-tmava: #E0A22E; --svetla: #FAF6F0; }
+:root[data-barva="oranzova"], :root:not([data-barva]) { --akcent: #FF8A3D; --akcent-tmava: #F07522; --svetla: #FCF3EE; }
+:root[data-barva="koralova"] { --akcent: #FF7661; --akcent-tmava: #F25F48; --svetla: #FDF0EC; }
+:root[data-barva="limetkova"] { --akcent: #C5E04B; --akcent-tmava: #B1CC36; --svetla: #F5F7F4; }
+:root[data-barva="broskvova"] { --akcent: #FFA27A; --akcent-tmava: #F98B5E; --svetla: #FCF2ED; }
+:root[data-barva="zluta"] { --akcent: #FFD23F; --akcent-tmava: #F2BF1D; --svetla: #F9F7F2; }
+
+
+.mz-skrt::after { background: var(--akcent); }
+.mz-ikona, .pr-cislo { background: var(--svetla); color: #0F6E98; }
+
+
+.ba-handle span { background: var(--akcent); color: #222222; }
+.xr-pin.is-on { background: var(--akcent); color: #222222; }
+
+
+.bg-paper .text-brand:not(.bg-paper .bg-white *) { color: #0F6E98; }
+.bg-paper:not(section) .text-slate-500, section.bg-paper .text-slate-500 { color: #475569; }
+.bg-paper :is(.text-slate-400):not(.bg-paper .bg-white *) { color: #64748B; }
+section.bg-paper .x.bg-paper { background: #fff; --x-bg: #fff !important; }
+section.bg-paper .x.bg-paper .bg-white { background: var(--svetla); }
+
+
+.na-petroleji :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) { color: #222222; }
+.na-petroleji :is(.text-slate-500, .text-slate-600, .text-slate-700):not(.na-petroleji :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) *) { color: #D5DCE2; }
+.na-petroleji .text-brand:not(.na-petroleji :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) *, .bg-white, .bg-paper) { color: #5BC0EB; }
+.na-petroleji .text-brand.uppercase:not(.na-petroleji :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) *) { color: var(--akcent); }
+.na-petroleji .zz-dot { box-shadow: 0 0 0 6px #222222; }
+.na-petroleji .zz-path polyline { stroke: #5BC0EB; }
+
+
+.role-svetle .role-card { background: #fff; border-color: #E2E8F0; }
+.role-svetle .role-card:hover, .role-svetle .role-card:focus-visible { background: #fff; border-color: #1386B7; box-shadow: 0 20px 40px -20px rgba(19,134,183,.45); }
+.role-svetle .role-glow { background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 30%), rgba(19,134,183,.12), transparent 70%); }
+.role-svetle .role-art, .role-svetle .text-honey, .role-svetle .text-brand-sky { color: #0F6E98; }
+.role-svetle .role-art .ro-lit { color: #1386B7; stroke: #1386B7; }
+.role-svetle .text-white { color: #222222; }
+.role-svetle .text-slate-300 { color: #475569; }
+.role-svetle .role-card.is-chosen { border-color: #1386B7 !important; box-shadow: 0 0 0 2px #1386B7; }
+.role-svetle .role-chosen { background: var(--akcent); color: #222222; }
+
+
+[data-barva=limetkova] .text-honey, [data-barva=limetkova] .na-petroleji .text-brand.uppercase:not(.na-petroleji :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) *) { color: #5BC0EB; }
+[data-barva=limetkova] .role-svetle .text-honey { color: #0F6E98; }
+[data-barva=limetkova] :is(.ba-handle span, .xr-pin.is-on) { background: #1386B7; color: #fff; }
+[data-barva=limetkova] .mz-skrt::after { background: #1386B7; }
+[data-barva=limetkova] .role-svetle .role-chosen { background: #0F6E98; color: #fff; }
+
+
+#barvy { position: fixed; z-index: 90; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; padding: 6px; border-radius: 999px; background: #fff; box-shadow: 0 10px 40px rgba(0,0,0,.35); font: 700 13px Inter, sans-serif; color: #222222; white-space: nowrap; }
+#barvy :is(button, a) { display: flex; align-items: center; gap: 7px; padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+#barvy i { width: 16px; height: 16px; border-radius: 50%; }
+#barvy [aria-pressed=true] { background: #222222; color: #fff; }
+@media (max-width: 767px) { #barvy { bottom: 82px; left: 12px; transform: none; gap: 0; padding: 4px; } #barvy :is(button, a) { padding: 8px; } #barvy span { display: none; } #barvy i { width: 22px; height: 22px; } }

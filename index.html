@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Náhled</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; background: #1f1f1f; color: #222; font: 17px/1.5 system-ui, "Segoe UI", sans-serif; }
+  form { width: 100%; max-width: 380px; padding: 28px; border-radius: 20px; background: #fff; }
+  form[hidden] { display: none; }
+  h1 { margin: 0 0 16px; font-size: 24px; }
+  label { font-weight: 600; }
+  input, button { width: 100%; margin-top: 8px; padding: 14px 16px; border-radius: 12px; font: inherit; }
+  input { border: 1px solid #94a3b8; }
+  button { margin-top: 14px; border: 0; background: #0f6e98; color: #fff; font-weight: 700; cursor: pointer; }
+  p { min-height: 1.5em; margin: 12px 0 0; color: #b91c1c; }
+</style>
+</head>
+<body>
+<form hidden>
+  <h1>Náhled webu</h1>
+  <label for="h">Heslo</label>
+  <input id="h" type="password" autocomplete="current-password" required>
+  <button>Otevřít</button>
+  <p role="alert"></p>
+</form>
+<script>
+(async function () {
+  var D = {"jmeno": "index.html", "sul": "0khf76WhDPUb6TI9vI9X1Q==", "kol": 600000, "iv": "S+huVbr1lalxEgXrw6pLEw==", "mac": "P88o2/PN2IAwivklIr5OtXEoxTV7KTIg/gZgeWffv2U=", "ct": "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"}, K = 'nahled-klic', S = crypto.subtle, f = document.forms[0], p = f.querySelector('p');
+  function b(t) { return Uint8Array.from(atob(t), function (c) { return c.charCodeAt(0); }); }
+  async function otevri(k) {
+    var iv = b(D.iv), ct = b(D.ct), n = new TextEncoder().encode(D.jmeno), z = new Uint8Array(n.length + iv.length + ct.length);
+    z.set(n); z.set(iv, n.length); z.set(ct, n.length + iv.length);
+    var m = await S.importKey('raw', k.slice(32), { name: 'HMAC', hash: 'SHA-256' }, false, ['verify']);
+    if (!await S.verify('HMAC', m, b(D.mac), z)) return false;
+    var a = await S.importKey('raw', k.slice(0, 32), 'AES-CBC', false, ['decrypt']);
+    var t = new TextDecoder().decode(await S.decrypt({ name: 'AES-CBC', iv: iv }, a, ct));
+    // až po úplném načtení brány, jinak prohlížeč web připíše k ní místo aby ji nahradil
+    if (document.readyState !== 'complete') await new Promise(function (r) { addEventListener('load', r, { once: true }); });
+    await new Promise(function (r) { setTimeout(r); });
+    document.open(); document.write(t); document.close();
+    return true;
+  }
+  var u = null;
+  try { u = localStorage.getItem(K); } catch (e) {}
+  if (u && await otevri(b(u)).catch(function () { return false; })) return;
+  f.hidden = false; f.h.focus();
+  f.onsubmit = async function (e) {
+    e.preventDefault(); p.textContent = 'Otevírám…';
+    var h = await S.importKey('raw', new TextEncoder().encode(f.h.value.trim()), 'PBKDF2', false, ['deriveBits']);
+    var k = new Uint8Array(await S.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: b(D.sul), iterations: D.kol }, h, 512));
+    var t = btoa(String.fromCharCode.apply(null, k)), stary = null;
+    try { stary = localStorage.getItem(K); localStorage.setItem(K, t); } catch (x) {}
+    if (!await otevri(k)) { try { stary ? localStorage.setItem(K, stary) : localStorage.removeItem(K); } catch (x) {} p.textContent = 'Heslo nesedí, zkuste to znovu.'; f.h.select(); }
+  };
+})();
+</script>
+</body>
+</html>

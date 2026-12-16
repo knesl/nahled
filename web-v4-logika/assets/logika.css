@@ -1,0 +1,46 @@
+
+:root[data-barva="koralova"], :root:not([data-barva]) { --akcent: #FF7661; --akcent-tmava: #F25F48; --ton: #FDF0EC; }
+:root[data-barva="medova"] { --akcent: #F2B84B; --akcent-tmava: #E0A22E; --ton: #FAF6F0; }
+:root[data-barva="broskvova"] { --akcent: #FFA27A; --akcent-tmava: #F98B5E; --ton: #FCF2ED; }
+:root[data-barva="oranzova"] { --akcent: #FF8F1F; --akcent-tmava: #F27D05; --ton: #FCF4EC; }
+:root[data-barva="limetkova"] { --akcent: #C5E04B; --akcent-tmava: #B1CC36; --ton: #F5F7F4; }
+
+
+.hlavni { background-color: var(--akcent); color: #222222; transition: background-color .25s, color .25s; }
+.hlavni:hover { background-color: var(--akcent-tmava); }
+
+.je-hlavni :is(header, .fixed) .hlavni:not(.dlg *, #mnav *) { background-color: #1386B7; color: #fff; }
+.je-hlavni :is(header, .fixed) .hlavni:not(.dlg *, #mnav *):hover { background-color: #0F6E98; }
+section.blok-cena { background-color: var(--ton); }
+
+
+.bg-paper .text-brand:not(.bg-paper .bg-white *) { color: #0F6E98; }
+.bg-paper .text-slate-500 { color: #475569; }
+.bg-paper .text-slate-400:not(.bg-paper .bg-white *) { color: #64748B; }
+section.bg-paper .x.bg-paper { background: #fff; --x-bg: #fff !important; }
+section.bg-paper .x.bg-paper .bg-white { background: #F1F6F9; }
+
+
+.na-tmave :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) { color: #222222; }
+.na-tmave :is(.text-slate-500, .text-slate-600, .text-slate-700):not(.na-tmave :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) *) { color: #D5DCE2; }
+.na-tmave .text-brand:not(.na-tmave :is(.bg-white, .bg-paper, .bg-brand-pale, .zz-card) *, .bg-white, .bg-paper) { color: #5BC0EB; }
+.na-tmave .zz-dot { box-shadow: 0 0 0 6px #222222; }
+.na-tmave .zz-path polyline { stroke: #5BC0EB; }
+
+
+section.bg-brand :is(.text-brand-sky, .text-slate-300, .text-slate-400):not(section .bg-white *) { color: #fff; }
+
+
+.role-card { background: linear-gradient(160deg, rgba(19,134,183,.5), rgba(19,134,183,.12) 65%); border-color: rgba(91,192,235,.4); }
+.role-card:hover, .role-card:focus-visible { background: #1386B7; border-color: #5BC0EB; }
+
+
+#barvy { position: fixed; z-index: 90; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 2px; padding: 6px; border-radius: 999px; background: #fff; box-shadow: 0 10px 40px rgba(0,0,0,.35); font: 700 13px Inter, sans-serif; color: #222222; white-space: nowrap; }
+#barvy button { display: flex; align-items: center; gap: 7px; padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+#barvy i { width: 16px; height: 16px; border-radius: 50%; }
+#barvy [aria-pressed=true] { background: #222222; color: #fff; }
+@media (max-width: 1023px) { #barvy span { display: none; } }
+@media (max-width: 767px) { #barvy { bottom: 82px; left: 12px; transform: none; gap: 0; padding: 4px; } #barvy button { padding: 8px; } #barvy i { width: 20px; height: 20px; } }
+.stitek { display: none; position: absolute; z-index: 30; left: 12px; top: 12px; padding: 6px 12px; border-radius: 8px; font: 800 13px Inter, sans-serif; background: #fff; color: #222222; border: 2px solid #222222; }
+.ukaz-logiku .stitek { display: block; }
+.ukaz-logiku main > section { position: relative; outline: 2px dashed #94A3B8; outline-offset: -2px; }
