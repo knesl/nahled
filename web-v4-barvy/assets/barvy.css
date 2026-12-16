@@ -1,0 +1,24 @@
+
+:is(h1, h2, h3, h4, h5):not([class*="text-brand"], #sr-calc-app *) { color: rgb(var(--n)); }
+a.text-brand, a[class*="hover:text-brand"] { --z: var(--o); }
+i.text-brand, i.text-brand-sky, span.bg-brand-pale { --z: var(--ik); }
+
+.hlavni { transition: background-color .25s, color .25s; }
+
+.je-hlavni :is(header, .fixed) .hlavni:not(.dlg *, #mnav *) { background-color: rgb(var(--btn2)) !important; color: rgb(var(--btn2-t)) !important; }
+.je-hlavni :is(header, .fixed) .hlavni:not(.dlg *, #mnav *):hover { background-color: rgb(var(--btn2-h)) !important; }
+
+
+.bg-black\/70, .ba-tag, .mz-karta, .pr-hotovo figcaption { --t: 255 255 255; --n: 255 255 255; --t2: 226 232 240; --t3: 226 232 240; --z: 255 255 255; color: #fff; }
+
+.role-card { background: rgb(var(--kartaT)); border-color: rgb(var(--t) / .18); }
+#hdr img { filter: var(--logo); }
+footer img[src*="cloudinary"] { filter: var(--logo-pata); }
+
+
+#sr-calc-app#sr-calc-app { --sr-dark: rgb(var(--cfgText)); --sr-text: rgb(var(--cfgText)); --sr-blue: rgb(var(--cfgVyber)); --sr-blue-hover: rgb(var(--cfgVyber-h)); --sr-blue-light: rgb(var(--cfgJemna)); }
+#sr-calc-app :is(.sr-calc-header, .sr-lead-topbar, .sr-model-promo) { background: rgb(var(--cfgHlava)) !important; color: rgb(var(--cfgHlava-t)) !important; }
+#sr-calc-app :is(.sr-calc-main-title, .sr-calc-step-pill, .sr-lead-heading, .sr-lead-kicker, .sr-role-switch-link, .sr-model-promo-text strong, .sr-model-promo-text p, .sr-model-tag) { color: rgb(var(--cfgHlava-t)) !important; }
+#sr-calc-app .sr-progress-bar:not(.is-active) { background: rgb(var(--cfgHlava-t) / .22); }
+#sr-calc-app .sr-progress-bar.is-active { background: rgb(var(--cfgPostup)); }
+@media (min-width: 1100px) { .barvy-panel #cookie { right: 376px !important; } }
