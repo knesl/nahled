@@ -3,6 +3,11 @@
 html, body { overflow-x: clip; }
 body { font-family: Archivo, Inter, sans-serif; }
 .old { border-bottom: 1px dotted #f59e0b; }
+
+.kontrola { background: #fdecec; box-shadow: inset 0 -2px 0 #f87171; cursor: help; }
+.scn-tab { overflow-x: auto; margin: 1.5rem 0; } .scn-tab table { border-collapse: collapse; width: 100%; font-size: .95em; }
+.scn-tab td { border: 1px solid #e2e8f0; padding: .5rem .75rem; vertical-align: top; } .scn-tab tr:first-child td { font-weight: 700; background: #f8fafc; }
+.scn-obr { width: 100%; height: auto; border-radius: 1rem; margin: 1.5rem 0; }
 .chg { border-bottom: 1px dashed #94a3b8; cursor: help; }
 .fill { color: #b45309; background: #fef3c7; padding: 0 .3em; border-radius: .25em; font-size: .92em; white-space: nowrap; }
 .pattern { background-color: #1F1F1F; background-image: linear-gradient(135deg, rgba(19,134,183,.12) 0%, transparent 55%), radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px); background-size: 100% 100%, 24px 24px; }
