@@ -88,3 +88,11 @@
 .web #sr-calc-app .sr-unit-price-main { font-stretch: 84%; font-weight: 720; letter-spacing: -.025em; }
 .web #sr-calc-app .sr-vat-badge { color: var(--svetlo); }
 .web #sr-calc-app :is(.sr-btn-next, .sr-btn-reveal-price, .sr-btn-submit-main) { border-radius: .5rem; box-shadow: none; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  :root :is(.web, .doma) :is(*, *::before, *::after) {
+    transition-property: opacity, color, background-color, border-color, fill, stroke, visibility !important;
+    transition-duration: .5s !important; transition-timing-function: ease !important; transition-delay: 0s !important;
+  }
+}
