@@ -424,3 +424,6 @@
 }
 @media (max-width: 799px) { .b-vzor-img { position: absolute; right: 1.25rem; top: 1.25rem; width: 3.5rem; } .b-box > div:first-of-type { padding-right: 3.5rem; } .b-box-podklady > div:first-of-type { padding-right: 0; } .b-ik { width: 3.5rem; height: 3.5rem; font-size: 1.4rem; } }
 @media (max-width: 599px) { .b-tl .d-tl { width: 100%; text-align: center; } }
+
+
+.role main .r-cesta.pas-svetly .rc-krok:not(.rc-krok-hlavni){background:#fff}
