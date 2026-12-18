@@ -427,3 +427,7 @@
 
 
 .role main .r-cesta.pas-svetly .rc-krok:not(.rc-krok-hlavni){background:#fff}
+
+
+.r-vice { background: var(--noc); padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.rv-rada { background: none; padding: 0; border-radius: 0; }
