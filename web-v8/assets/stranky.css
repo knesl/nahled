@@ -479,7 +479,10 @@
 .s-police li { position: absolute; left: 8%; right: 8%; top: calc(var(--i) * 4.6rem + 1rem); padding: 1.1rem 1.4rem 4rem; border-radius: .35rem; background: #fbfaf6; color: var(--text); font-weight: 680; font-stretch: 104%; font-size: 1.05rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 -10px 30px -18px rgba(0,0,0,.6), 0 30px 60px -30px rgba(0,0,0,.75); rotate: calc(var(--i) * 2deg - 2deg); animation: rPrijed 1s var(--e) calc(.2s + var(--i) * .18s) both; }
 .s-police li::before { content: ''; display: block; width: 2.5rem; height: .35rem; margin-bottom: .6rem; border-radius: 1rem; background: var(--modra); }
 .s-clanky { padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(4.5rem, 9vw, 8rem); background: #fff; }
-.scl-filtr { display: flex; flex-wrap: wrap; gap: .5rem; }
+.scl-filtr { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.scl-filtry { display: grid; gap: .75rem; }
+.scl-fl { min-width: 5.5rem; font-size: .8rem; font-weight: 700; color: #5b6470; text-transform: uppercase; letter-spacing: .04em; }
+.scl-nic { margin-top: 1.5rem; color: #5b6470; }
 .s-chip { padding: .6rem 1.1rem; border-radius: 2rem; box-shadow: inset 0 0 0 1.5px #cfd8dc; font-weight: 620; font-size: .95rem; transition: background-color .25s, color .25s, box-shadow .25s; }
 .s-chip:hover { box-shadow: inset 0 0 0 1.5px var(--text); }
 .s-chip.bg-ink { background: var(--noc); color: #fff; box-shadow: none; }
@@ -864,3 +867,14 @@
 
 .s-pas-box::after { content: ''; position: absolute; top: 0; left: calc(88% - 9rem); width: 64px; aspect-ratio: 96 / 40; transform: translateX(-50%); background: var(--svitidlo) center / contain no-repeat; filter: drop-shadow(0 6px 10px rgba(255,199,107,.5)); pointer-events: none; }
 .s-pas-svetly .s-pas-box::after { display: none; }
+
+
+.sps-rada { display: grid; gap: 2.5rem; padding: 4rem 0; }
+@media (min-width: 900px) { .sps-rada { grid-template-columns: 1fr 1.2fr; align-items: start; } }
+.sps-cesty { display: grid; gap: 1rem; list-style: none; padding: 0; margin: 0; }
+.sps-cesty li { background: #fff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 1.5rem; }
+.sps-cesty span { font-weight: 900; color: var(--brand, #1d6fb8); font-size: 1.5rem; }
+.sps-cesty h3 { margin-top: .25rem; font-size: 1.2rem; font-weight: 800; }
+.sps-cesty p { margin-top: .4rem; color: #475569; }
+.sps-cesty a { display: inline-block; margin-top: .75rem; font-weight: 700; color: var(--brand, #1d6fb8); }
+.sps-cesty a i { margin-left: .35rem; font-size: .8em; }
