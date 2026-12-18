@@ -257,7 +257,7 @@
 @media (min-width: 800px) { .cisla { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1150px) { .cisla { grid-template-columns: repeat(4, 1fr); gap: 2.5rem; } .cisla strong { font-size: clamp(4.5rem, 7vw, 7rem); } }
 
-.d-argumenty { background: var(--beton, #eef2f3); }
+.d-argumenty { background: var(--beton, #e6ebec); }
 .d-argumenty .cisla { padding: clamp(2.5rem, 5vw, 4rem) 0; gap: 2rem; }
 .d-argumenty .cisla strong { font-size: clamp(3.2rem, 6vw, 5rem); color: var(--modra); }
 .d-argumenty .cisla b { margin-top: .5rem; font-size: 1.1rem; }

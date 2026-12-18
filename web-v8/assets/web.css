@@ -31,7 +31,7 @@
 
 .web .bg-ink, .web .pattern { background: var(--noc); background-image: none; }
 .web .bg-ink-2 { background-color: #142630; }
-.web .bg-paper { background-color: #eef2f3; }
+.web .bg-paper { background-color: #e6ebec; }  
 .web .bg-brand-pale { background-color: #e9f2f6; }
 .web .ring-paper { --tw-ring-color: #eef2f3; }
 

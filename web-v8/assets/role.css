@@ -213,7 +213,7 @@
 @media (min-width: 800px) { .rbk-rada { grid-template-columns: repeat(3, 1fr); } }
 
 
-.r-duvody { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #eef2f3; }
+.r-duvody { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #e6ebec; }
 .rd-rada { display: grid; gap: 2rem; }
 .rd-obraz { position: sticky; top: 5rem; z-index: 2; margin: 0 calc(-1 * clamp(1.1rem, 4vw, 3rem)); padding: .75rem 0; background: #eef2f3; }
 .rd-koje { display: block; width: auto; height: min(34vh, 17rem); margin: 0 auto; fill: none; stroke: var(--text); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
@@ -272,7 +272,7 @@
 }
 
 
-.r-chat { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #eef2f3; }
+.r-chat { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #e6ebec; }
 .rch-rada { display: grid; gap: 2.5rem; }
 .rch-tel { display: inline-flex; align-items: center; gap: .8rem; margin-top: 1.75rem; font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 680; font-stretch: 92%; letter-spacing: -.02em; }
 .rch-tel i { font-size: .6em; color: var(--modra); }
@@ -323,7 +323,7 @@
 @media (min-width: 1000px) { .rl-rada { grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); gap: 5rem; } .rl-bok { position: sticky; top: 7rem; align-self: start; } }
 
 
-.r-barvy { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #eef2f3; --ram: #8f9294; --panel: #e3e3da; --dvere: #f3f0e7; }
+.r-barvy { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #e6ebec; --ram: #8f9294; --panel: #e3e3da; --dvere: #f3f0e7; }
 .r-barvy[data-barvy="premium"] { --ram: #151618; --dvere: #3a4045; }
 .rb-rada { display: grid; gap: 3rem; align-items: center; }
 .rb-prepinac { display: inline-flex; gap: .25rem; margin-top: 2rem; padding: .3rem; border-radius: .6rem; background: #fff; box-shadow: inset 0 0 0 1px #d5dde0; }
@@ -374,7 +374,7 @@
 @media (min-width: 900px) { .ra-rada { grid-template-columns: 1.1fr 1fr; gap: 5rem; } .ra-dalsi { grid-template-columns: 1fr 1fr; gap: 0 3rem; } }
 
 
-.r-boxy { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #eef2f3; }
+.r-boxy { padding: clamp(4.5rem, 9vw, 8.5rem) 0; background: #e6ebec; }
 .rbx-rada { display: grid; gap: 3rem; align-items: center; }
 .rbx-obr { width: 100%; height: auto; fill: none; stroke: var(--text); stroke-width: 2; }
 .rbx-box { fill: #dfe5e7; }
@@ -401,7 +401,7 @@
 }
 
 
-.role main .pas-svetly { background: #eef2f3; }
+.role main .pas-svetly { background: #e6ebec; }
 .role main .pas-svetly .d-zajima, .role main .pas-svetly .s-pas-svetly .s-pas-box { background: #fff; }
 
 
@@ -436,7 +436,7 @@
 .r-projekt { padding: clamp(3.5rem, 7vw, 6rem) 0; }
 
 
-.r-terminy { padding: clamp(4rem, 8vw, 7rem) 0; background: #eef3f6; }
+.r-terminy { padding: clamp(4rem, 8vw, 7rem) 0; background: #e6ebec; }
 .rt-rada { display: grid; gap: 3rem; }
 @media (min-width: 900px) { .rt-rada { grid-template-columns: 1fr 1fr; } }
 .rt-karty { margin-top: 1.5rem; display: grid; gap: .9rem; }
@@ -446,7 +446,7 @@
 .rt-karty span { color: var(--tlum); line-height: 1.55; }
 
 
-.s-cist { padding: clamp(4rem, 8vw, 7rem) 0; background: #eef2f3; }
+.s-cist { padding: clamp(4rem, 8vw, 7rem) 0; background: #e6ebec; }
 .s-cist-rada { display: grid; gap: 0 3rem; margin-top: 2rem; }
 .s-cist-rada a { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: center; padding: 1.4rem 0; border-top: 2px solid var(--text); }
 .s-cist-rada small { color: var(--modra); font-weight: 640; }
