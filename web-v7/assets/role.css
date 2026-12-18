@@ -399,3 +399,28 @@
   .role .rch-tecky { display: none !important; }
   .role .rch-txt { opacity: 1 !important; }
 }
+
+
+.role main .pas-svetly { background: #eef2f3; }
+.role main .pas-svetly .d-zajima, .role main .pas-svetly .s-pas-svetly .s-pas-box { background: #fff; }
+
+
+.b-pas { padding: clamp(2.5rem, 5vw, 4rem) 0; background: #fff; }
+.b-box { position: relative; overflow: hidden; display: grid; gap: 1.5rem; align-items: center; padding: clamp(1.75rem, 4vw, 2.75rem); border-radius: 1rem; background: var(--noc); color: #fff; }
+.b-box::before { content: ''; position: absolute; top: 0; left: 4%; width: 16rem; height: 100%; background: linear-gradient(rgba(255,199,107,.3), rgba(255,199,107,0)); clip-path: polygon(45% 0, 55% 0, 100% 100%, 0 100%); pointer-events: none; }
+.b-box > * { position: relative; }
+.role main .b-box h2 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); max-width: 24ch; }
+.b-box p:not(.s-pas-k) { margin-top: .6rem; color: #c9d8de; max-width: 38rem; }
+.b-vzor-img { width: 5.5rem; height: auto; filter: drop-shadow(0 0 1px rgba(255,255,255,.45)) drop-shadow(0 18px 24px rgba(0,0,0,.6)); }
+.b-ik { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; border-radius: 1rem; background: rgba(255,255,255,.08); color: var(--svetlo); font-size: 1.9rem; }
+.b-tl { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.b-odkaz { display: inline-flex; align-items: center; gap: .5rem; color: #fff; font-weight: 640; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: .25em; }
+.b-odkaz:hover { text-decoration-color: var(--svetlo); }
+@media (min-width: 800px) {
+  .b-box { grid-template-columns: auto 1fr auto; gap: 2.5rem; padding-block: 1.5rem; }
+  .b-vzor-img { width: 6.5rem; margin-block: -.25rem; }
+  .b-tl { flex-direction: column; align-items: stretch; text-align: center; }
+  .b-odkaz { justify-content: center; }
+}
+@media (max-width: 799px) { .b-vzor-img { position: absolute; right: 1.25rem; top: 1.25rem; width: 3.5rem; } .b-box > div:first-of-type { padding-right: 3.5rem; } .b-box-podklady > div:first-of-type { padding-right: 0; } .b-ik { width: 3.5rem; height: 3.5rem; font-size: 1.4rem; } }
+@media (max-width: 599px) { .b-tl .d-tl { width: 100%; text-align: center; } }
