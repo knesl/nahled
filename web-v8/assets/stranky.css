@@ -878,3 +878,14 @@
 .sps-cesty p { margin-top: .4rem; color: #475569; }
 .sps-cesty a { display: inline-block; margin-top: .75rem; font-weight: 700; color: var(--brand, #1d6fb8); }
 .sps-cesty a i { margin-left: .35rem; font-size: .8em; }
+
+
+.s-vzor-galerie { padding: clamp(4rem, 8vw, 7rem) 0; background: #fff; }
+.svg-mriz { display: grid; gap: 1rem; margin-top: clamp(2rem, 4vw, 3rem); grid-template-columns: repeat(2, 1fr); }
+.svg-mriz figure { position: relative; margin: 0; overflow: hidden; border-radius: 1.1rem; background: #e6ebec; aspect-ratio: 3 / 4; }
+.svg-mriz img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s var(--e); }
+.svg-mriz .svg-render { background: radial-gradient(circle at 50% 35%, #f6f8f8, #d9e0e3); }
+.svg-mriz .svg-render img { object-fit: contain; padding: 8% 10%; }
+.svg-mriz figcaption { position: absolute; left: .8rem; bottom: .8rem; padding: .3rem .65rem; border-radius: 99px; background: rgba(14, 27, 34, .78); color: #fff; font-size: .78rem; font-weight: 600; }
+@media (hover: hover) { .svg-mriz figure:hover img { transform: scale(1.04); } }
+@media (min-width: 900px) { .svg-mriz { grid-template-columns: repeat(4, 1fr); } }
