@@ -1,0 +1,611 @@
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: clamp(1.1rem,2vw,1.6rem) 0 clamp(1.5rem,3vw,2.5rem);scroll-margin-top: 4.5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{margin: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava li{line-height: 1.35}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app{--sr-dark: #14242c;--sr-dark-2: #0e1b22;--sr-blue: #0f6e98;--sr-blue-hover: #0f6e98;--sr-blue-light: #eef2f3;--sr-green: #0f6e98;--sr-green-bg: #eef2f3;--sr-red: #b23a2e;--sr-red-bg: #fbefed;--sr-border: #cfd8dc;--sr-border-strong: #8b9aa2;--sr-text: #14242c;--sr-muted: #4c5d66;--sr-linka: #cfd8dc;font-family: Archivo,Inter,sans-serif;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(button,a,input,select,label):focus-visible,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app label:has(input:focus-visible){outline: 3px solid #ffc76b !important;outline-offset: 3px;box-shadow: 0 0 0 3px #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{display: flex;flex-direction: column;overflow: clip;border-radius: 1.25rem;background: #fff;box-shadow: 0 24px 50px -34px rgba(14,27,34,.55)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body{flex: 1;padding: 1.15rem 1.75rem 1.35rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{position: sticky;bottom: 0;z-index: 5;padding: .75rem 1.75rem;background: #fff;border-top: 1px solid var(--sr-linka)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-header{display: grid;grid-template-columns: auto 1fr;align-items: center;gap: .4rem 1.5rem;padding: 1rem 1.75rem 0;background: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-header-top{display: contents}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-step-pill{order: 1;font-size: .95rem;font-weight: 650;letter-spacing: 0 !important;text-transform: none !important;color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-progress-track{order: 2;gap: .35rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-main-title{order: 3;grid-column: 1 / -1;font-size: .875rem !important;font-weight: 500 !important;color: #4c5d66 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-progress-bar{height: 5px;background: #e6ebec}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head{margin-bottom: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head h3{font-size: clamp(1.4rem,2vw,1.7rem) !important;font-weight: 640 !important;font-stretch: 112%;letter-spacing: -.022em;line-height: 1.1 !important;color: #14242c !important;margin-bottom: .3rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head p{font-size: 1rem;line-height: 1.4}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-label-lg,.sr-dims-title){font-size: 1.05rem;font-weight: 650;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-label{font-size: .95rem;font-weight: 650;margin-bottom: .35rem;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-label-row{margin-bottom: .35rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-label-row .sr-label{margin-bottom: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-hint,.sr-footnote,.sr-preset-label,.sr-legal-micro,.sr-dims-sub){font-size: .875rem;line-height: 1.35;font-weight: 400;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-hint{margin-top: .25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-footnote{margin-top: .75rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-req{color: #b23a2e}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mt-5{margin-top: 1.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mt-4{margin-top: .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mt-3{margin-top: .65rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mb-4{margin-bottom: .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mb-2{margin-bottom: .1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-qty-box,.sr-dims-box){padding-top: 1.1rem;border-top: 1px solid var(--sr-linka)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card,.sr-addon-card){border: 0;border-radius: 1rem;background: #fff !important;box-shadow: inset 0 0 0 1px #b8c4c9;transform: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card.is-selected,.sr-choice-card.is-selected,.sr-addon-card.is-checked){background: #eef2f3 !important;box-shadow: inset 0 0 0 2.5px #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card) .sr-radio-indicator{width: 1.6rem;height: 1.6rem;border: 1.5px solid #8b9aa2;background: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .is-selected .sr-radio-indicator{background: #0f6e98 !important;border-color: #0f6e98 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-radio-indicator::after{left: 7.5px !important;top: 3px !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-cards{gap: .75rem;margin-top: .55rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card{display: grid;grid-template-columns: auto 1fr auto;align-items: center;gap: 1rem;padding: .9rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge{width: 3.1rem;height: 3.1rem;border-radius: 50%;background: #0f6e98 !important;color: #fff !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge svg{width: 1.75rem;height: 1.75rem;stroke-width: 3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-texts{gap: .1rem;padding: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-texts strong,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card.is-selected .sr-role-texts strong{font-size: 1.25rem;font-weight: 660;font-stretch: 106%;letter-spacing: -.012em;color: #14242c !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-texts small,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card.is-selected .sr-role-texts small{font-size: .95rem;color: #4c5d66 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-dostanete,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card.is-selected .sr-role-dostanete{margin-top: .3rem;padding: 0;border: 0;font-size: .95rem;font-weight: 600;color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-radio-indicator{position: relative;top: auto;right: auto;align-self: start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-section-block.has-error .sr-role-card{box-shadow: inset 0 0 0 2px #b23a2e}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-inline-error{font-size: .95rem;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-top{gap: 1rem;flex-wrap: nowrap}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-controls{gap: .7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-btn{width: 3rem;height: 3rem;border-radius: 50%;background: #fff !important;box-shadow: inset 0 0 0 1.5px #b8c4c9;color: #14242c !important;font-size: 1.5rem;font-weight: 500}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-input{width: 2.2em;font-size: 2.9rem !important;font-weight: 640;font-stretch: 112%;letter-spacing: -.03em;line-height: 1;color: #14242c;border-bottom: 3px solid #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada{position: relative;flex-wrap: nowrap;align-items: flex-end;gap: min(5px,.35vw);min-height: 0;height: 4rem;margin-top: .8rem;padding: 0 .9rem;overflow: hidden;border-radius: .5rem;background: linear-gradient(rgba(255,199,107,.5),rgba(255,199,107,.05) 72%) 0 4px / 100% 100% no-repeat,#0e1b22;border-top: 4px solid #ffc76b;border-bottom: 5px solid #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada i{flex: 0 1 1.5rem;width: auto;min-width: 0;height: 2.7rem;border-radius: 0;background: linear-gradient(#5b6b74,#5b6b74) 0 22% / 100% 2px no-repeat,linear-gradient(90deg,transparent 40%,#fff 40%) 0 100% / 100% 76% no-repeat,repeating-linear-gradient(#e9e4d6 0 3px,#d9d3c3 3px 4px);box-shadow: 0 0 0 1px #3a4a53}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada i::after{right: 58%;left: 48%;top: 60%;width: 3px;height: 3px;background: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada.is-husta{gap: 2px}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada.is-husta i{width: auto;height: 2.7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada.is-husta i::after{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-row{margin-top: .8rem;gap: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pills{gap: .45rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill{min-height: 2.5rem;padding: .35rem .95rem;border-radius: 999px;background: #fff !important;box-shadow: inset 0 0 0 1px #b8c4c9;font-size: .95rem;font-weight: 600;color: #14242c !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill.is-active{background: #0f6e98 !important;box-shadow: none;color: #fff !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-upsell-box,.sr-bulk-ok){margin-top: .8rem;padding: 0;background: none;border: 0;font-size: .95rem;line-height: 1.4;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-upsell-content strong,.sr-upsell-box.is-amber .sr-upsell-content strong,.sr-bulk-ok strong){color: #14242c;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-upsell-content p,.sr-upsell-box.is-amber .sr-upsell-content p){font-size: .95rem;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-upsell-icon,.sr-upsell-box.is-amber .sr-upsell-icon,.sr-check-dot){flex: none;width: 1.5rem;height: 1.5rem;background: #0f6e98;color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-check-dot{font-size: .875rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-upsell-box.is-amber .sr-upsell-icon{background: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2{gap: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2:has(.sr-card-badge) > .sr-choice-card{display: grid;grid-template-columns: 7.5rem 1fr;align-items: center;padding: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media{height: 7.6rem !important;border-radius: .6rem;background: #e6ebec !important;padding: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media.is-product img{padding: .5rem;object-fit: contain}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media.is-service-icon img{transform: none;mix-blend-mode: normal;object-fit: cover}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-body{padding: .1rem .4rem .1rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-title-row{align-items: flex-start;margin-bottom: .25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-title{font-size: 1.1rem;font-weight: 660;font-stretch: 106%;letter-spacing: -.012em;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-desc{font-size: .9rem;line-height: 1.38;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-body{padding-top: 1.9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge){top: .75rem;left: 9.1rem;right: auto;max-width: none;padding: .2rem .65rem;background: #14242c;font-size: .875rem;font-weight: 600;line-height: 1.3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-inputs-grid-koje,.sr-inputs-grid-2){gap: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input{height: 2.9rem;padding: 0 .9rem;border: 1px solid #8b9aa2;border-radius: .5rem;background: #fff;font-size: 1.05rem;font-weight: 600;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input:hover{background: #fff;border-color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input:focus{border-color: #0f6e98;box-shadow: 0 0 0 3px rgba(15,110,152,.2);outline: none !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input.has-unit{padding-right: 2.8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input::placeholder{color: #5d6d76;font-weight: 400}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input.is-valid{border-color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input.is-invalid{border-color: #b23a2e;background: #fbefed}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-field-err{font-size: .9rem;font-weight: 600}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-badge{font-size: .95rem;font-weight: 600}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mini-btn{font-size: .9rem;font-weight: 600}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-grid-2{gap: .5rem;margin-top: .3rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-block{gap: .4rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-low-ceiling,.sr-helper-subbox){border-radius: 1rem;background: #eef2f3;padding: 1rem 1.15rem;font-size: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-low-ceiling-btn{border-radius: .5rem;background: #0f6e98;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-alert-red{border-radius: 1rem;background: #fbefed;color: #8f2c22;font-size: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addons-grid{gap: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card{padding: 1rem;gap: .9rem;align-items: flex-start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-thumb{width: 2.6rem;height: 2.6rem;border-radius: 50%;background: #e6ebec !important;color: #0f6e98 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card.is-checked .sr-addon-thumb{background: #0f6e98 !important;color: #fff !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-thumb svg{width: 1.5rem;height: 1.5rem;stroke-width: 1.9}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-top{gap: .75rem;align-items: flex-start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-title{font-size: 1.05rem;font-weight: 660;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-desc{font-size: .925rem;line-height: 1.4;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-checkbox{flex: none;background: #8b9aa2}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-checkbox:checked{background: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-disabled-pill{font-size: .875rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-status-banner{margin-bottom: 1rem;padding-bottom: .8rem;font-size: 1rem;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-status-banner.is-ready::after{background: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-card.is-highlighted{flex-direction: column;gap: .7rem;padding: .2rem 1.35rem;border-color: var(--sr-linka)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon svg{width: 2.4rem;height: 2.4rem;stroke-width: 1.6}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-kicker{font-size: .95rem;font-weight: 600;letter-spacing: 0 !important;text-transform: none !important;margin-bottom: .25rem;color: #0f6e98 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-body h4{font-size: 1.2rem !important;font-weight: 660 !important;font-stretch: 106%;line-height: 1.2 !important;color: #14242c !important;margin-bottom: .4rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-body p{font-size: .95rem;line-height: 1.45;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-intermezzo-actions{padding-top: 1rem;margin-top: 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main){min-height: 3.25rem;padding: 0 1.75rem;border-radius: .5rem;background: #0f6e98 !important;box-shadow: none;font-size: 1.1rem;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-next.is-warning-confirm{background: #b23a2e !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-back{min-height: 3.25rem;font-size: 1.05rem;font-weight: 600;color: #4c5d66 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-back:disabled{visibility: hidden}
+@media (hover: hover) and (pointer: fine){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card,.sr-addon-card:not(.is-disabled)):not(.is-selected,.is-checked):hover{background: #fff !important;box-shadow: inset 0 0 0 2px #0f6e98;transform: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main):hover:not(:disabled){background: #0a5678 !important;transform: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill:not(.is-active):hover{background: #fff !important;box-shadow: inset 0 0 0 1.5px #0f6e98;color: #0f6e98 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-btn:hover{background: #0f6e98 !important;color: #fff !important}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-showcase{margin: 0;padding: 1.5rem 1.6rem 1.35rem;border-radius: 1rem;background: #0e1b22;color: #fff;text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-top-pills{justify-content: flex-start;gap: .5rem .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-notice-badge{background: none;padding: 0;color: #ffc76b;font-size: .95rem;font-weight: 560;letter-spacing: 0 !important;text-transform: none !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-scope-label{width: auto;text-align: left;font-size: .95rem;font-weight: 400;color: #d3dde1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-row{justify-content: flex-start;margin: .5rem 0 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-main{font-size: clamp(1.75rem,2.9vw,2.35rem);font-weight: 640;font-stretch: 112%;letter-spacing: -.028em;text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-vat-badge{color: #d3dde1;font-size: .95rem;font-weight: 400}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-price-block{padding-top: .9rem;border-color: rgba(255,255,255,.22);text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main{font-size: 1rem;line-height: 1.45;text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-total-inline-sub,.sr-price-role-note,.sr-estimate-micro){font-size: .9rem;font-weight: 400;line-height: 1.4;color: #c9d8de;text-align: left !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-save-calc{margin: 0;text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-save-calc{width: 100%;min-height: 2.9rem;padding: .4rem 1.2rem;border-radius: .5rem;background: #fff;box-shadow: inset 0 0 0 1.5px #b8c4c9;font-size: 1rem;font-weight: 650;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-save-calc:hover{background: #fff;box-shadow: inset 0 0 0 1.5px #0f6e98;color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-save-calc-note,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-save-calc-note span{display: inline;font-size: .875rem;line-height: 1.4;color: #4c5d66;text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-save-calc-note{display: block;margin-top: .4rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-showcase{border: 0;padding: 0;overflow: visible}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-topbar{padding: 0 0 .7rem;align-items: flex-start;gap: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-kicker{display: block;margin-bottom: .2rem;font-size: .95rem;font-weight: 560;letter-spacing: 0 !important;text-transform: none !important;color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-heading{font-size: clamp(1.25rem,1.8vw,1.5rem) !important;font-weight: 640 !important;font-stretch: 112%;letter-spacing: -.02em;line-height: 1.15 !important;color: #14242c !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-switch-link{flex: none;border-radius: 999px;background: #fff !important;box-shadow: inset 0 0 0 1px #b8c4c9;font-size: .9rem;font-weight: 600}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col{display: grid;grid-template-columns: 1fr 1fr;gap: .7rem 1rem;align-items: start;padding: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col > :not(.sr-field-group){grid-column: 1 / -1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col > *{margin-top: 0 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col .sr-label-row{flex-wrap: wrap;gap: .1rem .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-required-tag,.sr-optional-tag,.sr-valid-tag){padding: 0;background: none;font-size: .875rem;font-weight: 500;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-valid-tag{color: #0f6e98;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-consent-row{font-size: .9rem;line-height: 1.35;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-free-guarantee-title{font-size: .95rem;font-weight: 600;color: #0f6e98;text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-free-guarantee-box{text-align: left}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-submit-main{width: 100%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-legal-micro{margin: 0 !important;text-align: left !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-legal-micro a{color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-col{padding: 0;background: none;border-radius: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-doc-mockup{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-list{display: grid;gap: 1rem 1.75rem;margin: 0;padding: 1rem 0 0;border-top: 1px solid var(--sr-linka)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-list li{padding: 0;border: 0;gap: .8rem;align-items: flex-start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-badge{width: 1.75rem;height: 1.75rem;color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-text strong{font-size: 1rem;font-weight: 650;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-text span{font-size: .9rem;line-height: 1.38;color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-back-link-row{margin-top: .9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-back-subtle{font-size: .95rem;color: #4c5d66 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-small-scope-alert{margin: 0;border-radius: 1rem;background: #eef2f3;color: #14242c;font-size: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-small-scope-alert :is(p,strong){color: inherit;font-size: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-upsell-recalc{border-radius: .5rem;background: #0f6e98 !important;font-size: 1rem;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-thankyou h3{font-weight: 640 !important;font-stretch: 112%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-thankyou-icon{background: #0f6e98 !important;color: #fff !important}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body > .sr-fade-in > div:has(> .sr-price-showcase){display: grid;grid-template-columns: minmax(0,1fr) minmax(0,1.35fr);grid-template-rows: auto auto 1fr auto auto;gap: .8rem 2rem;align-items: start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase) > .sr-alert-red{grid-column: 1 / -1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-price-showcase,.sr-save-calc,div:has(> .sr-price-showcase) > .sr-small-scope-alert){grid-column: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-lead-showcase,.sr-lead-grid){display: contents}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-topbar{grid-column: 2;grid-row: 1;padding: 0;align-self: start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-col{grid-column: 1 / -1;grid-row: 4}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-list{grid-template-columns: repeat(3,1fr)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-back-link-row{grid-column: 1 / -1;grid-row: 5;margin: 0}
+}
+@media (max-width: 760px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: 1.5rem 0 2rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{gap: 1rem;margin-bottom: 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava h2{font-size: 2.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava .d-uvod{margin-top: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava ul{font-size: 1rem;gap: .35rem .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{border-radius: 1rem;margin: 0 -.35rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-header{padding: .9rem 1rem 0;gap: .3rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body{padding: 1rem 1rem 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{padding: .6rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-next{padding: 0 1rem;font-size: 1.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-back:disabled{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-cards{grid-template-columns: 1fr;gap: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card{padding: .8rem;gap: .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge{width: 2.9rem;height: 2.9rem;border-radius: 50%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-texts small,.sr-role-dostanete,.sr-card-desc,.sr-addon-desc,.sr-benefit-body p,.sr-pkg-text span,.sr-consent-row,.sr-upsell-content p,.sr-bulk-ok,.sr-preset-pill,.sr-total-inline-sub,.sr-price-role-note,.sr-estimate-micro,.sr-small-scope-alert p){font-size: 1rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-hint,.sr-footnote,.sr-preset-label,.sr-legal-micro,.sr-dims-sub,.sr-save-calc-note,.sr-save-calc-note span){font-size: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-top{flex-wrap: wrap}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-controls{width: 100%;justify-content: space-between}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-input{font-size: 3.2rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-btn{width: 3.25rem;height: 3.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada{gap: 2px;padding: 0 .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada i::after{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada.is-husta{gap: 1px}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill{min-height: 2.75rem;padding: .35rem .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2{grid-template-columns: 1fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2:has(.sr-card-badge) > .sr-choice-card{grid-template-columns: 5.6rem 1fr;align-items: start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media{height: 6.6rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-body{padding: .1rem .2rem .1rem .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge){left: 7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-grid-4{grid-template-columns: 1fr 1fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-inputs-grid-koje{grid-template-columns: 1fr 1fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-inputs-grid-koje .sr-col-span-mobile{grid-column: 1 / -1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addons-grid{grid-template-columns: 1fr;gap: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card{padding: .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-card.is-highlighted{flex-direction: row;padding: 1rem 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-intermezzo-actions{position: sticky;bottom: 0;z-index: 5;margin: .5rem -1rem -1.25rem;padding: .6rem 1rem;background: #fff;flex-direction: column-reverse;gap: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-reveal-price{width: 100%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-intermezzo-actions .sr-btn-back{min-height: 2.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase){display: grid;gap: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-showcase{padding: 1.15rem 1.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-main{font-size: clamp(1.45rem,7.1vw,1.9rem)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col{grid-template-columns: 1fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-topbar{flex-direction: column;gap: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-grid{display: flex;flex-direction: column-reverse;gap: 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-back-link-row{margin: 0}
+}
+@media (max-width: 420px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava ul{font-size: .95rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main{display: block}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-inline-sub{display: block}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-col{padding-top: .95rem;border-top: 1px solid var(--sr-linka)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-list{padding: 0 !important;border: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card{overflow: visible}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-body{padding-top: .1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge){top: -.7rem;left: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head:has(+ .sr-cards-grid-2 .sr-card-badge){margin-bottom: 1.25rem}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: 1.25rem 0 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-header{grid-template-columns: auto 1fr auto}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-main-title{grid-column: auto}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body{padding: .95rem 1.75rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{padding: .6rem 1.75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main,.sr-btn-back){min-height: 3rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body > .sr-fade-in > div:has(> .sr-price-showcase){grid-template-rows: auto auto auto auto auto auto;gap: .75rem 2rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase) > .sr-price-showcase{grid-row: 1 / span 2}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase) > .sr-save-calc{grid-row: 3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase) > .sr-small-scope-alert{grid-row: 4}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-topbar{grid-column: 2;grid-row: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col{grid-column: 2;grid-row: 2 / span 3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-col{grid-row: 5}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-back-link-row{grid-row: 6}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-alert-red):has(> .sr-price-showcase) > .sr-alert-red{grid-row: 7}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col{gap: .55rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app{pointer-events: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app > *{pointer-events: auto}
+}
+@media (min-width: 1000px) and (max-height: 690px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: .8rem 0 .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-header{padding-top: .7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body{padding: .7rem 1.75rem .7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{padding: .45rem 1.75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main,.sr-btn-back){min-height: 2.75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head{margin-bottom: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head:has(+ .sr-cards-grid-2 .sr-card-badge){margin-bottom: 1.05rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head h3{font-size: 1.45rem !important;margin-bottom: .15rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-mt-5{margin-top: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-qty-box,.sr-dims-box){padding-top: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card{padding: .6rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media{height: 6.2rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada{height: 3.2rem;margin-top: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada i,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-rada.is-husta i{height: 2.2rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-preset-row,.sr-upsell-box,.sr-bulk-ok){margin-top: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill{min-height: 2.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input{height: 2.55rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-showcase{padding: 1.1rem 1.35rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-row{margin: .3rem 0 .7rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main > *{margin: 0;padding: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main strong{display: inline;font-size: inherit}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-card:first-child{padding-left: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-card:last-child{padding-right: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body:has(.sr-intermezzo-actions){display: flex;flex-direction: column;padding-bottom: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-intermezzo-actions){flex: 1;display: flex;flex-direction: column}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in > .sr-intermezzo-actions{margin: auto -1.75rem 0;padding: .6rem 1.75rem 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2:has(.sr-card-badge) > .sr-choice-card{grid-template-columns: 6.7rem 1fr;padding: .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media{height: 6.9rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-body{padding: 0 .4rem 0 .9rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main{text-align: left !important}
+@media (max-width: 760px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-main{font-size: clamp(1.3rem,6.2vw,1.9rem);white-space: nowrap}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-preset-grid-4,.sr-preset-grid-suteren,.sr-preset-grid-2) .sr-preset-pill{padding: .3rem .35rem;font-size: .95rem !important;letter-spacing: -.01em}
+}
+@media (max-width: 760px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase){grid-template-columns: minmax(0,1fr)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-upsell-recalc{white-space: normal;line-height: 1.25;padding: .7rem 1rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-thankyou h3{line-height: 1.15 !important;text-wrap: balance}
+@media (min-width: 761px) and (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: 1.75rem 0 2rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{gap: 1rem;margin-bottom: 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava .d-uvod{margin-top: .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava ul{grid-template-columns: repeat(4,auto);justify-content: space-between;gap: .4rem 1rem;font-size: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase){display: grid;gap: 1.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-grid{grid-template-columns: minmax(0,1fr);gap: 1.75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-grid > .sr-form-col{order: -1}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava h2{margin: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj dl,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj dd,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj dt,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj p{margin: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj [data-d]{font-variant-numeric: tabular-nums}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .zar,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) svg .zar *{stroke: #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5{display: grid;grid-template-columns: repeat(5,1fr);gap: .35rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5 i{height: 1.35rem;border-radius: .2rem;background: linear-gradient(90deg,transparent 47%,rgba(0,0,0,.35) 47% 53%,transparent 53%),#24414e;box-shadow: inset 0 0 0 1px rgba(0,0,0,.4);transition: background .5s,box-shadow .5s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5 i.sviti{background: linear-gradient(90deg,transparent 47%,rgba(120,72,0,.4) 47% 53%,transparent 53%),#ffc76b;box-shadow: 0 0 14px rgba(255,199,107,.55)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-progress-track,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-main-title{position: absolute;width: 1px;height: 1px;overflow: hidden;clip-path: inset(50%)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-header{padding: 0;display: block;height: 0;overflow: visible;position: relative;z-index: 2}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-step-pill{position: absolute;right: 1.5rem;top: 1.15rem;padding: 0;background: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head{padding-right: 7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app:has(.sr-price-showcase) .sr-calc-step-pill,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app:has(.sr-intermezzo-actions) .sr-calc-step-pill{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card{grid-template-columns: auto 1fr auto;padding: .6rem .9rem .6rem .6rem;gap: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge{width: 4.9rem;height: 4.9rem;border-radius: .65rem;background: #0e1b22 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge svg{width: 4.1rem;height: 4.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card{padding: .7rem .9rem .7rem .7rem;gap: .85rem;align-items: center;height: 100%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-thumb,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card.is-checked .sr-addon-thumb{width: 3.7rem;height: 3.7rem;border-radius: .65rem;background: #0e1b22 !important;color: #fff !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-thumb svg{width: 2.35rem;height: 2.35rem;stroke-width: 1.5}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card:not(.is-checked) .zar *{stroke: #7c98a3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-title{line-height: 1.2}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-desc{margin-top: .15rem;line-height: 1.32}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-benefit-icon,.sr-pkg-badge){display: grid;place-items: center;flex: none;border-radius: .65rem;background: #0e1b22;color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon{width: 4rem;height: 4rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon svg{width: 2.5rem;height: 2.5rem;stroke-width: 1.5}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-badge{width: 2.6rem;height: 2.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-badge svg{width: 1.6rem;height: 1.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2:has(.sr-card-badge) > .sr-choice-card{grid-template-columns: 9rem 1fr;padding: 0;align-items: stretch;min-height: 8.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card .sr-card-media{position: relative;height: auto !important;min-height: 100%;border-radius: 1rem 0 0 1rem;overflow: hidden;background: #0e1b22 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media :is(img,img.sr-zoom-turnkey,img.sr-zoom-koje){position: absolute;inset: 0;width: 100%;height: 100%;padding: 0 !important;object-fit: cover !important;transform: none !important;max-width: none;max-height: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-body{align-self: center;padding: .7rem .9rem .7rem 1.05rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card.is-selected::after{content: '';position: absolute;inset: 0;border-radius: inherit;pointer-events: none;box-shadow: inset 0 0 0 3px #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge),:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-badge{top: .6rem;left: .6rem;z-index: 2;max-width: 7.8rem;background: #ffc76b;color: #14242c;font-size: .875rem;font-weight: 650;line-height: 1.15;border-radius: .4rem;text-align: left;white-space: normal}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head:has(+ .sr-cards-grid-2 .sr-card-badge){margin-bottom: .95rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-row{display: block}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-row .sr-preset-label{display: block;margin-bottom: .45rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pills{display: grid;grid-template-columns: repeat(6,1fr);gap: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pills .sr-preset-pill{grid-column: span 2;min-height: 3.1rem;line-height: 1.15}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pills .sr-preset-pill:nth-child(n+4){grid-column: span 3}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: 1.1rem 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) :is(.d-sirka,.r-sirka){max-width: 77rem}
+}
+@media (min-width: 1000px) and (max-height: 690px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).d-cena{padding: .65rem 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge{width: 4.2rem;height: 4.2rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge svg{width: 3.6rem;height: 3.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2:has(.sr-card-badge) > .sr-choice-card{min-height: 7.4rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pills .sr-preset-pill{min-height: 2.7rem}
+}
+@media (max-width: 760px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-cards-grid-2:has(.sr-card-badge) > .sr-choice-card{grid-template-columns: 6.6rem 1fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card .sr-card-media{height: auto !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-body{padding: .75rem .75rem .75rem .85rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge),:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-badge{max-width: 5.6rem;left: .5rem;top: .5rem;padding: .25rem .45rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge{width: 4.2rem;height: 4.2rem;border-radius: .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-card .sr-svg-badge svg{width: 3.6rem;height: 3.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-step-pill{right: 1rem;top: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head{padding-right: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-step-head h3{padding-right: 5.5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon{width: 3.4rem;height: 3.4rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon svg{width: 2.1rem;height: 2.1rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefits-grid .sr-benefit-card .sr-benefit-icon{background: #0e1b22 !important;color: #fff !important;padding: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col{background: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge),:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-badge{top: auto;bottom: .5rem;left: .5rem}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-inputs-grid-koje{grid-template-columns: 1fr 1fr 1.55fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-col{grid-column: 1;grid-row: 4 / span 2;padding-top: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase) > .sr-small-scope-alert{grid-column: 1 / -1;grid-row: 7}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-form-col{grid-row: 2 / span 4}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-list{grid-template-columns: 1fr;gap: .55rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-package-list li{align-items: center}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-text strong{line-height: 1.2}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-pkg-text span{font-size: .875rem;line-height: 1.3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body > .sr-fade-in > div:has(> .sr-price-showcase){grid-template-columns: minmax(0,1fr) minmax(0,1.2fr)}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-card-badge,.sr-preselect-badge),:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-badge{max-width: 6.5rem;padding: .25rem .5rem}
+@media (min-width: 1000px) and (max-width: 1220px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app:has(.sr-dims-box) .sr-calc-step-pill{display: none}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app{--foto: 9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-badge{top: auto;bottom: 0;left: 0;width: var(--foto);max-width: none;padding: .35rem .3rem .4rem;border-radius: 0 0 0 1rem;text-align: center;box-sizing: border-box;box-shadow: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-body{padding-top: .7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge){padding-top: 0}
+@media (max-width: 760px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app{--foto: 6.6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:has(> .sr-card-badge) .sr-card-body{padding-top: .75rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-badge{text-wrap: balance}
+@media (min-width: 1000px) and (max-width: 1220px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-dims-box:has(#srSirka) .sr-preset-pill{font-size: .875rem;padding-inline: .2rem;letter-spacing: -.02em}
+}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) :is(.sklep,.slogan,.kde){display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep-dole{display: contents}
+}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) :is(.d-sirka,.r-sirka){background: linear-gradient(#22343d,#14232b 30%,#0e1b22);border-radius: 1.75rem;padding: 1rem;box-shadow: inset 0 1px 0 rgba(255,255,255,.22),inset 0 -6px 0 rgba(0,0,0,.45),0 34px 60px -34px rgba(14,27,34,.8)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{display: grid;grid-template-columns: 21rem minmax(0,1fr);grid-template-areas: "n d" "o d";gap: .6rem 1.25rem;align-items: center;margin: 0 0 .9rem;color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava > div:has(> h2){grid-area: n;padding-left: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava h2{font-size: 1.6rem;white-space: nowrap}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava .d-uvod{margin-top: .3rem;font-size: .95rem;line-height: 1.35;color: #c9d8de}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5{grid-area: o;margin-left: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj{grid-area: d;align-self: stretch;display: grid;grid-template-columns: minmax(0,1fr) auto;align-items: center;gap: 1.5rem;padding: .85rem 1.5rem;border-radius: .9rem;background: radial-gradient(120% 160% at 88% 0,rgba(255,199,107,.17),transparent 60%),#050c10;box-shadow: inset 0 3px 10px #000,inset 0 0 0 1px #33474f;color: #ffc76b;transition: background .6s,color .6s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj dl{display: grid;grid-template-columns: repeat(4,auto);justify-content: space-between;gap: .5rem 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj dt{font-size: .875rem;font-weight: 500;color: #a8936a}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj dd{font-size: 1.35rem;font-weight: 640;font-stretch: 108%;letter-spacing: -.015em;line-height: 1.2;white-space: nowrap}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj div:not(.je-ted,.je-hotovo) dd{opacity: .4}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj .je-ted dd{text-decoration: underline;text-decoration-thickness: 3px;text-underline-offset: .28em}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj-cena{text-align: right;padding-left: 1.5rem;border-left: 1px solid #3a3323}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj-cena span,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj-cena small{display: block;font-size: .875rem;font-weight: 500;color: #a8936a}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj-cena small:empty{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj-cena b{display: block;font-size: 2.1rem;font-weight: 660;font-stretch: 114%;letter-spacing: -.03em;line-height: 1.1;white-space: nowrap}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"]:not(.je-odeslano) .dj{background: linear-gradient(#ffe1a8,#ffc76b);color: #14242c;box-shadow: inset 0 2px 6px rgba(120,72,0,.5),0 0 44px rgba(255,199,107,.5)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"]:not(.je-odeslano) .dj :is(dt,.dj-cena span,.dj-cena small){color: #4b3a16}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"]:not(.je-odeslano) .dj .je-ted dd{text-decoration: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"]:not(.je-odeslano) .dj dd{font-size: 1.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .dj-cena{border-color: rgba(75,58,22,.35)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .dj dl{grid-template-columns: repeat(2,auto);gap: .3rem 1.5rem;justify-content: start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{border-radius: 1.1rem;background: #dfe6e9;box-shadow: inset 0 2px 5px rgba(14,27,34,.28)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in > .sr-intermezzo-actions{background: #dfe6e9;border-top: 1px solid #c3ced3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card,.sr-addon-card){background: #fff !important;box-shadow: inset 0 0 0 1px #c3ced3,0 5px 0 #a9b7be;transition: transform .12s,box-shadow .12s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card.is-selected,.sr-choice-card.is-selected,.sr-addon-card.is-checked){background: #fff !important;transform: translateY(4px);box-shadow: inset 0 0 0 3px #0f6e98,0 1px 0 #0a5678}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addon-card.is-disabled{background: #eef2f3 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-preset-pill,.sr-qty-btn){border-radius: .7rem;background: #fff !important;box-shadow: inset 0 0 0 1px #c3ced3,0 4px 0 #a9b7be;font-weight: 650}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-btn{width: 4rem;height: 3.4rem;font-size: 1.8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill.is-active{background: #0f6e98 !important;color: #fff !important;transform: translateY(3px);box-shadow: 0 1px 0 #0a5678}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-qty-btn,.sr-preset-pill,.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main):active{transform: translateY(3px)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-input{background: none;border: 0;font-size: 3.2rem !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-input{background: #fff;box-shadow: inset 0 2px 3px rgba(14,27,34,.12)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main){border-radius: .8rem;background: #ffc76b !important;color: #14242c !important;box-shadow: inset 0 0 0 1px #e3a745,0 5px 0 #c58a2c;margin-bottom: 5px}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-btn-next,.sr-btn-reveal-price,.sr-btn-submit-main):hover:not(:disabled){background: #ffd694 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-next:disabled{opacity: 1;background: #cbd4d8 !important;color: #4c5d66 !important;box-shadow: 0 5px 0 #a9b7be}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-next.is-warning-confirm{background: #b23a2e !important;color: #fff !important;box-shadow: 0 5px 0 #7c251c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-hint,.sr-footnote,.sr-preset-label,.sr-dims-sub,.sr-legal-micro,.sr-step-head p,.sr-btn-back,.sr-save-calc-note,.sr-save-calc-note span){color: #40515a !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-low-ceiling,.sr-helper-subbox,.sr-small-scope-alert){background: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-showcase{background: #fff;color: #14242c;border-radius: .3rem .3rem 0 0;padding: 1.1rem 1.3rem 1.5rem;-webkit-mask: conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;mask: conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-row{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-notice-badge){color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-price-scope-label,.sr-total-inline-sub,.sr-price-role-note,.sr-estimate-micro){color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main{color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-price-block{border-color: #cfd8dc;margin-top: .7rem}
+}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app{margin-top: -9rem;padding-top: 9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{min-height: min(calc(100vh - 4.5rem - 12.6rem),30.500rem)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body{padding: 1rem 1.5rem .9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{padding: .55rem 1.5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> :is(.sr-qty-box,.sr-dims-box)){display: grid;grid-template-columns: minmax(0,1fr) minmax(0,1.08fr);grid-template-rows: auto 1fr auto;gap: 0 2.25rem;align-items: start}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in > :is(.sr-qty-box,.sr-dims-box){grid-column: 2;grid-row: 1 / span 2;margin: 0;padding: 0 0 0 2.25rem;border: 0;border-left: 1px solid #b8c4c9;align-self: stretch}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box) > .sr-step-head{grid-column: 1 / -1;grid-row: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in > .sr-section-block + .sr-qty-box{grid-row: 2}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box) > :is(.sr-upsell-box,.sr-bulk-ok){grid-column: 1 / -1;grid-row: 3;margin-top: 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> :is(.sr-qty-box,.sr-dims-box)) > :is(.sr-section-block,.sr-cards-grid-2){grid-column: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> :is(.sr-qty-box,.sr-dims-box)) :is(.sr-role-cards,.sr-cards-grid-2){grid-template-columns: 1fr;gap: .9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-dims-box) .sr-step-head{padding-right: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-addons-grid{grid-template-columns: repeat(3,minmax(0,1fr));gap: 1rem .85rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-grid-4{grid-template-columns: 1fr 1fr}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-preset-grid-4,.sr-preset-grid-2,.sr-preset-grid-suteren){gap: .6rem .6rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-inputs-grid-koje{gap: .8rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-inputs-grid-2{grid-template-columns: minmax(0,1fr) minmax(0,1.3fr)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in > .sr-intermezzo-actions{margin-inline: -1.5rem;padding-inline: 1.5rem}
+}
+@media (min-width: 1000px) and (max-height: 690px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) :is(.d-sirka,.r-sirka){padding: .75rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{margin-bottom: .7rem;gap: .4rem 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5 i{height: 1.1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj{padding-block: .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{min-height: calc(100vh - 4.5rem - 10.6rem)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-body{padding: .7rem 1.5rem .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{padding: .4rem 1.5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-footnote{margin-top: .55rem !important}
+}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-top-pills{display: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-price-block{margin: 0;padding: 0;border: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-role-note{margin-top: .4rem}
+}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-showcase{padding: .85rem 1.2rem 1.3rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app div:has(> .sr-price-showcase){row-gap: .6rem !important}
+}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-lead-showcase{background: none}
+}
+@media (min-width: 1000px) and (max-height: 690px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon{width: 3rem;height: 3rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-benefit-icon svg{width: 1.9rem;height: 1.9rem}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .dj{display: none}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace){--pl: #13232b;--tx: #fff;--tl: #b9c9d0;--li: #2f4650;--ka: #1b2f39;--kv: #24404c;--od: #7cc4e8}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"]{--pl: #fff;--tx: #14242c;--tl: #4c5d66;--li: #cfd8dc;--ka: #fff;--kv: #eef2f3;--od: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) :is(.d-sirka,.r-sirka){padding: 0;overflow: clip;border-radius: 1.5rem;background: #0e1b22;box-shadow: 0 0 0 1px #0e1b22,0 34px 60px -34px rgba(14,27,34,.8)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{position: relative;overflow: hidden;color: #fff;margin: 0;isolation: isolate}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava .d-uvod{color: #e6ebec}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep{--mx: 62%;--my: 55%;position: absolute;inset: 0;z-index: -1;background: #050c10}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep img{position: absolute;inset: 0;width: 100%;height: 100%;object-fit: cover;transition: opacity 1s ease,filter 1s ease}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep .stary{object-position: 50% 60%;filter: brightness(.95) saturate(.9);opacity: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep .novy{object-position: 50% 60%;transform: scale(1.16);transform-origin: 48.8% 93%;opacity: 0;filter: brightness(.3)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep .baterka{position: absolute;inset: 0;background: radial-gradient(circle 9.5rem at var(--mx) var(--my),rgba(255,199,107,.16),rgba(5,12,16,.45) 62%,rgba(5,12,16,.9) 100%);transition: opacity .8s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep::after{content: '';position: absolute;inset: 0;background: linear-gradient(rgba(8,17,22,.88),rgba(8,17,22,.35) 34%,transparent 52%,transparent 66%,rgba(8,17,22,.85))}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="2"] .sklep .baterka{opacity: .55}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):is([data-krok="3"],[data-krok="4"],[data-krok="m"],[data-krok="5"]) .sklep :is(.baterka,.stary){opacity: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):is([data-krok="3"],[data-krok="4"],[data-krok="m"],[data-krok="5"]) .sklep .novy{opacity: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="3"] .sklep .novy{filter: brightness(.42) saturate(.8)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="4"] .sklep .novy{filter: brightness(.62)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="m"] .sklep .novy{filter: brightness(.8)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .sklep .novy{filter: brightness(1.08)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep-dole{display: grid;gap: .7rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .slogan{margin: 0;opacity: 0;font-size: 1.7rem;font-weight: 640;font-stretch: 112%;letter-spacing: -.025em;line-height: 1.05;text-shadow: 0 2px 18px rgba(0,0,0,.6);transition: opacity .8s .5s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .slogan{opacity: 1}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .kde{font-size: .875rem;color: #e6ebec;visibility: hidden}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):is([data-krok="3"],[data-krok="4"],[data-krok="m"],[data-krok="5"]) .kde{visibility: visible}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5 i{background: linear-gradient(90deg,transparent 47%,rgba(0,0,0,.35) 47% 53%,transparent 53%),rgba(60,92,106,.85)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .okna5 i.sviti{background: linear-gradient(90deg,transparent 47%,rgba(120,72,0,.4) 47% 53%,transparent 53%),#ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app{--sr-linka: var(--li);--sr-text: var(--tx);--sr-muted: var(--tl);color: var(--tx)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{border-radius: 0;background: var(--pl);box-shadow: none;transition: background .9s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in > .sr-intermezzo-actions{background: var(--pl);border-top: 1px solid var(--li)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-step-head h3,.sr-label-lg,.sr-dims-title,.sr-label,.sr-role-texts strong,.sr-role-card.is-selected .sr-role-texts strong,.sr-card-title,.sr-addon-title,.sr-qty-input,.sr-upsell-box,.sr-bulk-ok,.sr-bulk-ok strong,.sr-upsell-content strong,.sr-upsell-box.is-amber .sr-upsell-content strong,.sr-calc-status-banner,.sr-benefit-body h4,.sr-dims-sub strong){color: var(--tx) !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-step-head p,.sr-hint,.sr-footnote,.sr-preset-label,.sr-dims-sub,.sr-role-texts small,.sr-role-card.is-selected .sr-role-texts small,.sr-card-desc,.sr-addon-desc,.sr-benefit-body p,.sr-upsell-content p,.sr-upsell-box.is-amber .sr-upsell-content p,.sr-btn-back){color: var(--tl) !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-calc-step-pill,.sr-role-dostanete,.sr-role-card.is-selected .sr-role-dostanete,.sr-mini-btn,.sr-benefit-kicker){color: var(--od) !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-role-dostanete::before{border-color: var(--od)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok]:not([data-krok="5"]) #sr-calc-app :is(.sr-req,.sr-inline-error){color: #ffa396}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card,.sr-addon-card){background: var(--ka) !important;box-shadow: inset 0 0 0 1px #3d5661}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card.is-selected,.sr-choice-card.is-selected,.sr-addon-card.is-checked){background: #2a3b3c !important;box-shadow: inset 0 0 0 2.5px #ffc76b,0 0 30px -4px rgba(255,199,107,.45)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card.is-selected::after{box-shadow: inset 0 0 0 2.5px #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-choice-card:not(.is-selected) .sr-card-media img{filter: brightness(.5) saturate(.7)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-card-media img{transition: filter .5s}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card) .sr-radio-indicator{background: transparent;border-color: #7f98a3}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .is-selected .sr-radio-indicator{background: #ffc76b !important;border-color: #ffc76b !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .is-selected .sr-radio-indicator::after{border-color: #14242c !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-checkbox{background: #5b7682}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-checkbox:checked{background: #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-disabled-pill{color: #b9c9d0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card .sr-svg-badge,.sr-addon-thumb,.sr-addon-card.is-checked .sr-addon-thumb,.sr-benefits-grid .sr-benefit-card .sr-benefit-icon){background: #0a151b !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):not([data-krok="5"]) #sr-calc-app .sr-input{background: #0c181e;border-color: #6b8692;color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):not([data-krok="5"]) #sr-calc-app .sr-input::placeholder{color: #9fb2ba}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):not([data-krok="5"]) #sr-calc-app .sr-unit-badge{color: #b9c9d0;background: none}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-input{background: none;border-bottom-color: #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-qty-btn{background: var(--kv) !important;box-shadow: inset 0 0 0 1.5px #5b7682;color: #fff !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill{border-radius: .6rem;background: var(--kv) !important;box-shadow: inset 0 0 0 1px #4a6571;color: #fff !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill:not(.is-active):hover{background: #2e5160 !important;color: #fff !important;box-shadow: inset 0 0 0 1.5px #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-role-card,.sr-choice-card,.sr-addon-card:not(.is-disabled)):not(.is-selected,.is-checked):hover{background: var(--ka) !important;box-shadow: inset 0 0 0 2px #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-preset-pill.is-active{background: #ffc76b !important;box-shadow: none;color: #14242c !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):not([data-krok="5"]) #sr-calc-app :is(.sr-low-ceiling,.sr-helper-subbox){background: #24404c;color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace):not([data-krok="5"]) #sr-calc-app .sr-low-ceiling :is(b,p){color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-check-dot,.sr-upsell-icon,.sr-upsell-box.is-amber .sr-upsell-icon){background: #ffc76b;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-status-banner.is-ready::after{background: #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-btn-next:disabled{opacity: 1;background: #33505d !important;color: #b9c9d0 !important}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-price-showcase{background: #eef2f3;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-notice-badge{color: #0f6e98}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-price-scope-label,.sr-vat-badge,.sr-total-inline-sub,.sr-price-role-note,.sr-estimate-micro){color: #4c5d66}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-main{color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-total-price-block{border-color: #b8c4c9}
+}
+@media (max-width: 999px) and (prefers-reduced-motion: no-preference){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .sklep .novy{animation: nabeh 1.3s linear}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="1"] .sklep .baterka{animation: hleda 9s ease-in-out infinite}
+}
+@keyframes nabeh{0%{filter: brightness(.3)}
+12%{filter: brightness(1.15)}
+20%{filter: brightness(.45)}
+34%{filter: brightness(1.2)}
+42%{filter: brightness(.7)}
+60%,100%{filter: brightness(1.08)}
+}
+@keyframes hleda{0%,100%{transform: none}
+30%{transform: translate(-7%,5%)}
+65%{transform: translate(6%,-6%)}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep .baterka{inset: -12%}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) :is(.d-sirka,.r-sirka){width: calc(100% - 1rem);margin-inline: auto;padding: 0;border-radius: 1.25rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{display: flex;flex-direction: column;justify-content: space-between;gap: 5.5rem;padding: 1.1rem 1rem 1rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava h2{font-size: 2rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava .d-uvod{margin-top: .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .slogan{font-size: 1.5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep-dole{gap: .5rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep .baterka{--mx: 60%;--my: 62%}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-card{margin: 0}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-unit-price-main{color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep-dole{flex: 1;display: flex;flex-direction: column;padding-top: .9rem}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .slogan{margin-bottom: auto}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .slogan{color: #ffc76b}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .cena-hlava{gap: 0}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sklep-dole{min-height: 6.5rem;padding-top: .6rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada{--s-roli: 28.5rem;--bez-role: 28.6rem;border-radius: 1.1rem;background: #dfe6e9;color: #14242c}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .srn-chyba b{color: inherit}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada[data-role=""]{min-height: min(calc(100vh - 4.5rem - 12.6rem),30.5rem)}
+}
+@media (min-width: 1000px) and (max-height: 690px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada,:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada[data-role=""]{min-height: calc(100vh - 4.5rem - 10.6rem)}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada{--s-roli: 28rem;--bez-role: 38rem;border-radius: 0;background: #13232b;color: #fff}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .srn-stav::before{border-color: #2f4650;border-top-color: #ffc76b}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada a{color: #7cc4e8}
+}
+@media (max-width: 760px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada{--s-roli: 33rem;--bez-role: 49rem}
+}
+@media (max-width: 430px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada{--s-roli: 35.5rem;--bez-role: 56.7rem}
+}
+@media (max-width: 375px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada{--s-roli: 39.6rem;--bez-role: 60.6rem}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) .sr-nahrada{align-content: start;padding-top: 4rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace).je-odeslano #sr-calc-app .sr-calc-step-pill{display: none}
+@media (min-width: 1000px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box):not(:has(> .sr-section-block)) > .sr-qty-box{grid-column: 1 / -1;grid-row: 2;margin-top: 1.4rem;padding: 1.4rem 0 0;border: 0;border-top: 1px solid #b8c4c9}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box):not(:has(> .sr-section-block)) .sr-preset-pills{grid-template-columns: repeat(5,1fr)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box):not(:has(> .sr-section-block)) .sr-preset-pills .sr-preset-pill:nth-child(n){grid-column: auto}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box):not(:has(> .sr-section-block)) .sr-preset-row{margin-top: 1.4rem}
+}
+@media (min-width: 1000px) and (max-height: 690px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-fade-in:has(> .sr-qty-box):not(:has(> .sr-section-block)) > .sr-qty-box{margin-top: .9rem;padding-top: .9rem}
+}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="4"] .sklep .novy{filter: brightness(.54)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="m"] .sklep .novy{filter: brightness(.68)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .sklep .novy{filter: brightness(1.12)}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] .sklep::after{background: linear-gradient(90deg,rgba(8,17,22,.3),rgba(8,17,22,.2) 50%,transparent 78%),linear-gradient(rgba(8,17,22,.78),rgba(8,17,22,.3) 34%,rgba(8,17,22,.2) 62%,transparent 74%,rgba(8,17,22,.78))}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace)[data-krok="5"] :is(.cena-hlava h2,.d-uvod,.slogan,.kde){text-shadow: 0 0 10px rgba(8,17,22,.75),0 1px 2px rgba(8,17,22,.6)}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-na-klic{margin: .3rem 0 0;font-size: .875rem;line-height: 1.3;font-weight: 640;color: #0f6e98}
+@media (max-width: 999px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-na-klic{color: #ffc76b;font-size: 1rem}
+}
+:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app :is(.sr-addon-title,.sr-na-klic){text-wrap: balance}
+@media (max-width: 767px){:is(#cena,#cena-dum,#cena-vlastnik,#kalkulace) #sr-calc-app .sr-calc-footer{bottom: calc(65px + env(safe-area-inset-bottom,0px))}
+}
