@@ -833,3 +833,4 @@ to{transform: rotate(-3deg)}
 .srv-typ{font-size: 1rem;letter-spacing: 0}
 .srv-pozn{font-size: .875rem;letter-spacing: 0}
 }
+.u-rada img[src*="boxy-navrh-vyrez"]{object-fit: contain;background: #eef2f3;padding: 1.2rem 1.5rem .4rem}

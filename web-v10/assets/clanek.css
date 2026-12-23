@@ -20,6 +20,7 @@
 .cl .cl-hlava > p{margin: 0}
 .cl-uvodni{margin: 0 0 2rem;aspect-ratio: 2 / 1;border-radius: .75rem;overflow: hidden;background: #fff}
 .cl-uvodni img{width: 100%;height: 100%;object-fit: cover;object-position: 50% 45%}
+.cl-uvodni img[src*="moderni-sklep"]{object-position: 50% 6%}
 .cl-kresba{display: block;width: 100%;height: 100%;padding: 3% 5%;fill: none;stroke: #5d727b;stroke-linecap: round}
 .cl-kresba .cl-hl{stroke-width: 1.1;opacity: .95}
 .cl-kresba .cl-te{stroke-width: .8;opacity: .8}
@@ -81,6 +82,25 @@
 .cl-mince .cl-p{border-color: #b57a10;background: #ffc76b}
 .cl-mince .cl-h{border-color: #b57a10;background: linear-gradient(90deg,#ffc76b 50%,transparent 50%)}
 .cl .cl-hvezda{font-size: 1rem;line-height: 1.5}
+.cl-srov .cl-my{background: #e8f4fa}
+.cl-obal:has(.cl-ohen) .cl-hlava{grid-area: 1 / 1;padding-bottom: 7rem}
+.cl-ohen{grid-area: 1 / 1 / 2 / -1;align-self: end;justify-self: center;z-index: -1;display: block;width: 100vw;height: min(25vw,340px)}
+.cl-obal:has(.cl-vedle) .cl-hlava{grid-area: 1 / 1}
+.cl-vedle{grid-area: 1 / 2;align-self: end;z-index: -1;display: block;width: 100%;height: auto;opacity: .3}
+.cl-planky{display: grid;grid-template-columns: 1fr 1fr;grid-template-rows: auto auto;gap: 0 2rem;margin: 2.25rem 0 1.75rem}
+.cl-planky figure{display: grid;grid-template-rows: subgrid;grid-row: span 2;margin: 0}
+.cl-planky svg{display: block;align-self: end;width: 100%;height: auto;font: 500 22px Archivo,system-ui,sans-serif}
+.cl .cl-planky figcaption{margin-top: .9rem;line-height: 1.5}
+.cl-planky .cl-zed{fill: none;stroke: #14242c;stroke-width: 5;stroke-linejoin: round}
+.cl-planky .cl-cara{fill: none;stroke: #14242c;stroke-width: 4;stroke-linecap: round;stroke-linejoin: round}
+.cl-planky .cl-kolo{fill: none;stroke: #0f6e98;stroke-width: 5;stroke-linecap: round;stroke-linejoin: round}
+.cl-planky .cl-mira{fill: none;stroke: #7d9098;stroke-width: 1.6}
+.cl-planky .cl-box{margin: 0;padding: 0;border: 0;fill: #cfdde3;stroke: #14242c;stroke-width: 2}
+.cl-planky .cl-box.cl-b{fill: #ffe0a3}
+.cl-planky .cl-pneu{fill: #5d727b;stroke: #fff;stroke-width: 2.5}
+.cl-planky text{fill: #2a3b43;text-anchor: middle}
+@media (min-width: 2080px){.cl-vedle{grid-area: 1 / 1;width: min(540px,calc((100vw - 1216px) / 2 - 110px));transform: translateX(calc(-100% - 60px))}
+}
 .cl-pruhy{grid-column: 1 / -1;isolation: isolate;padding: 18rem 0 3rem}
 .cl-pruhy::before{z-index: -2;background: var(--noc)}
 .cl .cl-pruhy h1{max-width: none;margin-bottom: 1.4rem;color: #fff;text-shadow: 0 0 24px rgba(14,27,34,.6)}
@@ -120,7 +140,10 @@
 .cl .cl-telo .cl-toc a:hover{text-decoration: underline}
 .cl-karta{margin-top: 2.25rem;padding: 1.75rem;border-radius: 1rem;background: var(--noc)}
 .cl .cl-karta strong{display: block;margin-bottom: 1.25rem;color: #fff;font-size: 1.375rem;line-height: 1.2}
-@media (max-width: 1100px){.cl :is(.cl-obal,.cl-rada){grid-template-columns: minmax(0,768px);justify-content: center}
+@media (max-width: 1100px){.cl-obal:has(.cl-ohen) .cl-hlava{padding-bottom: 12rem}
+.cl-ohen{height: 200px}
+.cl-vedle{display: none}
+.cl :is(.cl-obal,.cl-rada){grid-template-columns: minmax(0,768px);justify-content: center}
 .cl aside,.cl .cl-pruhy ~ aside{grid-area: auto;padding: 2.5rem 0 0}
 .cl-text{padding-top: 3rem}
 .cl-lep{position: static}
@@ -152,8 +175,13 @@
 .cl-typy{height: 18.75rem;gap: 2px}
 .cl-typy :is(.cl-plech,.cl-panely){flex: 1}
 .cl .cl-typy figcaption{top: .5rem;left: 0;right: 0;margin: auto;width: max-content;padding: .1rem .45rem .2rem;font-size: .8rem}
+.cl-obal:has(.cl-ohen) .cl-hlava{padding-bottom: 9.5rem}
+.cl-ohen{height: 150px}
+.cl-ohen > g{transform: translateX(-258px)}
 }
-@media (max-width: 640px){.cl-srov{min-width: 0}
+@media (max-width: 640px){.cl-planky{grid-template-columns: 1fr;grid-template-rows: none;gap: 1.75rem}
+.cl-planky figure{display: block}
+.cl-srov{min-width: 0}
 .cl-srov,.cl-srov :is(tbody,tr,th,td){display: block}
 .cl-srov thead{display: none}
 .cl-srov tr{margin-bottom: .9rem;border: 1px solid #cfdde6;border-radius: .6rem;overflow: hidden}

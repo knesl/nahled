@@ -547,3 +547,8 @@
 }
 @media (max-width: 899px){.rbx-detail{right: .6rem;width: 38%}
 }
+.rbx-foto > img.rbx-vyrez{border-radius: 0;box-shadow: none;filter: drop-shadow(0 22px 26px rgba(14,27,34,.22))}
+.rbx-foto:has(.rbx-vyrez) figcaption{top: auto;bottom: -1.6rem;left: 0}
+.rbx-tab > div{grid-template-columns: 8.5rem 1fr}
+.r-spravci-odkaz{padding: 2rem 0}
+.r-spravci-odkaz .cena-pro-sebe{margin: 0}
