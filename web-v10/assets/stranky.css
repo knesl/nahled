@@ -400,7 +400,9 @@ to{transform: translateX(380px)}
 }
 @media (min-width: 1100px){.smi-rada{grid-template-columns: repeat(4,1fr)}
 }
-.s-hero-mapa .r-hero-viz{width: 100%}
+@media (min-width: 1100px){.smi-rada.smi-5{grid-template-columns: repeat(5,1fr)}
+}
+ .s-hero-mapa .r-hero-viz{width: 100%}
 .s-refy{padding: clamp(4rem,8vw,7rem) 0;background: #fff}
 .srf-a{display: grid;grid-template-columns: auto 1fr;gap: 1rem 1.25rem;align-items: center;padding: 1.5rem 0;border-top: 2px solid var(--text)}
 .srf-a:last-child{border-bottom: 2px solid var(--text)}

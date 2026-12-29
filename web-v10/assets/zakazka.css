@@ -1,5 +1,6 @@
 .pr-uvod{position:relative;display:grid;align-items:end;min-height:min(78vh,44rem);background:var(--noc);overflow:hidden}
 .pr-uvod img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.pr-uvod img.pr-vlevo{object-position:17% 50%}
 .pr-uvod::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(14,27,34,.86))}
 .pr-uvod .r-sirka{position:relative;z-index:1;width:100%;padding-bottom:clamp(1.8rem,4vw,3.4rem);color:#fff}
 .pr-uvod p{font-weight:640;font-size:clamp(1.05rem,1.5vw,1.3rem)}

@@ -23,12 +23,6 @@
 .r-body{display: grid;gap: .6rem;margin: 1.25rem 0}
 .r-body li,.rc-podklady dt{position: relative;padding-left: 1.6rem}
 .r-body li::before{content: '';position: absolute;left: .25rem;top: .28em;width: .38rem;height: .72rem;border: solid var(--modra);border-width: 0 2.5px 2.5px 0;rotate: 42deg}
-.r-protokol{position: relative;display: grid;gap: .55rem;width: min(17rem,100%);padding: 1.4rem 1.3rem 1.6rem;background: #fff;color: var(--text);border-radius: .35rem;box-shadow: 0 24px 50px -28px rgba(14,27,34,.55),inset 0 0 0 1px #dfe5e7;rotate: -2deg}
-.r-protokol b{font-weight: 660;font-stretch: 106%;line-height: 1.2;padding-right: 2.5rem}
-.r-protokol small{margin-bottom: .4rem;color: var(--tlum)}
-.r-protokol > i{display: block;height: .42rem;width: var(--w);border-radius: 1rem;background: #e3e9eb}
-.rpr-pdf{position: absolute;top: 1rem;right: 1rem;padding: .2rem .45rem;border-radius: .25rem;background: var(--modra);color: #fff;font-size: .7rem;font-weight: 700;letter-spacing: .04em}
-.rpr-plan{height: 5.5rem;margin: .4rem 0;border: 1.5px solid #9fb0b7;background: linear-gradient(90deg,transparent 32%,#9fb0b7 32% calc(32% + 1.5px),transparent 0 64%,#9fb0b7 64% calc(64% + 1.5px),transparent 0),linear-gradient(transparent 55%,#9fb0b7 55% calc(55% + 1.5px),transparent 0)}
  .rp-obal{position: relative;width: min(26rem,100%);margin: 0 auto;animation: rPrijed 1s var(--e) .15s both}
 .rp-obal::before{content: '';position: absolute;inset: 0;background: #dcdad1;border-radius: .3rem;rotate: 5deg;box-shadow: 0 30px 60px -30px rgba(0,0,0,.6)}
 .r-pozvanka{position: relative;padding: 2rem 2rem 1.75rem;background: #fbfaf6;color: var(--text);border-radius: .3rem;rotate: -2deg;box-shadow: 0 40px 80px -30px rgba(0,0,0,.75)}
@@ -163,16 +157,12 @@
 .rm-lista span{margin-left: .5rem}
 .rm-pole{display: flex;gap: .8rem;padding: .85rem 1.25rem;border-bottom: 1px solid #e6ebec}
 .rm-pole > span{min-width: 4.6rem;color: var(--tlum)}
-.rm-psat{font-weight: 620;white-space: nowrap;clip-path: inset(0 100% 0 0);animation: rmPsat var(--t) steps(var(--n)) var(--d) forwards}
-@keyframes rmPsat{to{clip-path: inset(0)}
-}
-.rm-telo{display: grid;gap: .7rem;padding: 1.4rem 1.25rem 1.2rem}
-.rm-telo i{display: block;height: .6rem;width: var(--w);border-radius: 1rem;background: #e3e9eb;transform-origin: left;transform: scaleX(0);animation: rmRadek .6s var(--e) forwards;animation-delay: calc(3.1s + var(--i) * .16s)}
-@keyframes rmRadek{to{transform: none}
-}
-.rm-odkaz{display: flex;align-items: center;gap: .6rem;margin: 0 1.25rem;padding: .8rem 1rem;border-radius: .5rem;background: #e9f2f6;color: var(--modra);font-weight: 620;font-size: .95rem;opacity: 0;animation: rObjev .5s 3.9s forwards}
+.rm-pole b{font-weight: 620}
+.rm-text{display: grid;gap: .7rem;padding: 1.2rem 1.25rem .4rem;line-height: 1.5}
 .rm-pata{display: flex;justify-content: flex-end;padding: 1.25rem}
-.rm-odeslat{display: inline-flex;align-items: center;gap: .5rem;padding: .7rem 1.2rem;border-radius: .5rem;background: var(--modra);color: #fff;font-weight: 650;animation: rmTep 2.2s 4.4s 3}
+.rm-odeslat{display: inline-flex;align-items: center;gap: .6rem;padding: .85rem 1.3rem;border-radius: .5rem;background: var(--modra);color: #fff;font-weight: 650;animation: rmTep 2.2s 2s 2;transition: background-color .2s}
+.rm-odeslat:hover{background: #0b5578}
+.rm-odeslat:focus-visible{outline: 3px solid var(--svetlo);outline-offset: 3px}
 @keyframes rmTep{0%,100%{box-shadow: 0 0 0 0 rgba(255,199,107,0)}
 40%{box-shadow: 0 0 0 9px rgba(255,199,107,.6)}
 }
@@ -183,7 +173,10 @@
 .rbk-rada h3{margin-top: 1rem;font-size: clamp(1.4rem,2.2vw,1.9rem);line-height: 1.15}
 .rbk-kratce{margin-top: .4rem;font-weight: 620}
 .rbk-rada p:not(.rbk-kratce){margin-top: .55rem;color: var(--tlum);line-height: 1.6}
-.rbk-rada .d-odkaz{margin-top: .9rem}
+.rbk-rada .d-odkaz,.rst-krok .d-odkaz{margin-top: .9rem}
+.rst-krok .d-odkaz{display: inline-block;margin-top: .3rem;white-space: nowrap}
+.rbk-krok{display: flex;flex-wrap: wrap;align-items: center;gap: 1rem 1.5rem;margin-top: clamp(2rem,4vw,3rem)}
+.rbk-krok p{max-width: 34rem;color: var(--tlum);line-height: 1.5}
 @media (min-width: 800px){.rbk-rada{grid-template-columns: repeat(3,1fr)}
 }
 .r-duvody{padding: clamp(4.5rem,9vw,8.5rem) 0;background: #e6ebec}
@@ -338,12 +331,6 @@
 @media (min-width: 900px){.rfz-rada{grid-template-columns: repeat(4,1fr);gap: 4px}
 .rfz-rada li{padding-right: 1.75rem}
 }
-.r-audit{padding: clamp(4.5rem,9vw,8.5rem) 0;background: #fff}
-.ra-rada{display: grid;gap: 3rem;align-items: center}
-.ra-obr{display: grid;place-items: center;padding: clamp(2rem,5vw,4rem);border-radius: 1rem;background: #eef2f3}
-.ra-obr .r-protokol{width: min(20rem,100%)}
-@media (min-width: 900px){.ra-rada{grid-template-columns: 1.1fr 1fr;gap: 5rem}
-}
 .r-boxy{padding: clamp(4.5rem,9vw,8.5rem) 0;background: #e6ebec}
 .rbx-rada{display: grid;gap: 3rem;align-items: center}
 .rbx-tab{margin: 2rem 0 .5rem;border-top: 2px solid var(--text)}
@@ -352,9 +339,7 @@
 @media (min-width: 900px){.rbx-rada{grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr);gap: 5rem}
 }
 @media (prefers-reduced-motion: reduce){.role *,.role *::before,.role *::after{animation: none !important;transition: none !important}
-.role :is(.rp-obal,.r-mail,.rp-prilohy span,.rm-odkaz,.rv-popisky text){opacity: 1}
-.role .rm-psat{clip-path: none}
-.role .rm-telo i{transform: none}
+.role :is(.rp-obal,.r-mail,.rp-prilohy span,.rv-popisky text){opacity: 1}
 .role .rp-bod mark{background-size: 100% 100%}
 .role .r-vykres [pathLength],.role .rc-podpis path{stroke-dashoffset: 0}
 .role .rch-tecky{display: none !important}
