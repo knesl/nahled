@@ -1105,10 +1105,14 @@ img[src*="/logo-"]{aspect-ratio: 4211 / 1420}
 @supports (height: 1svh){.pribeh{height: calc(100svh - 5rem)}
 }
 .pribeh.jen-okno{height: 0;min-height: 0;margin: 0}
-.jen-okno:not(.je-otevrena) .p-okno{display: none}
+.jen-okno:not(.je-otevrena,.je-dohrana) .p-okno{display: none}
+.pribeh.pribeh.je-dohrana{height: 100vh;min-height: 31rem}
+@supports (height: 1svh){.pribeh.pribeh.je-dohrana{height: 100svh}
+}
 .p-okno{position: absolute;inset: 0;overflow: hidden;background: var(--noc);transition: background-color .5s;outline: none}
 .je-otevrena .p-okno{position: fixed;z-index: 90;touch-action: none;user-select: none;-webkit-user-select: none}
-.je-otevrena{--dole: calc(5.6rem + env(safe-area-inset-bottom,0px))}
+.je-otevrena,.je-dohrana{--dole: calc(5.6rem + env(safe-area-inset-bottom,0px))}
+.pribeh{--ovl: clamp(1rem,.42rem + .62vw,1.7rem)}
 .ma-prezentaci,.ma-prezentaci body{overflow: hidden}
 .je-svetlo:not(.je-drive){--t1: var(--text);--t2: #3a4a53;--znak: var(--modra)}
 .je-svetlo .p-okno{background: var(--beton)}
@@ -1138,14 +1142,16 @@ main .pribeh.pribeh h1{font-size: clamp(2.7rem,5.9vw,5.6rem)}
 .je-drive .p-prepni button[aria-pressed="true"]{background: var(--svetlo);color: var(--noc)}
 .pribeh:not(.je-otevrena) .p-pas{display: none}
 .p-pas{position: absolute;z-index: 4;top: 4.9rem;left: var(--okraj);right: var(--okraj);display: flex;align-items: center;justify-content: space-between;gap: .5rem}
-.je-otevrena .p-pas{top: 1.1rem}
-.p-casti{flex: 0 1 34rem;display: flex;gap: .3rem;padding: .25rem .6rem;border-radius: .6rem;background: rgba(14,27,34,.97)}
-.p-casti > *{flex: 1 1 auto;display: flex;flex-direction: column;justify-content: center;min-height: 2.75rem;padding: .3rem .35rem;color: #d3dde1;font-size: .95rem;font-weight: 580;line-height: 1.2;text-align: center;text-decoration: none;white-space: nowrap}
+.je-otevrena .p-pas{top: 1.1rem;right: clamp(1rem,1.6vw,2.5rem);font-size: var(--ovl)}
+.p-casti{flex: 0 1 21em;display: flex;gap: .5em;padding: .25em .7em;border-radius: .6em;background: rgba(14,27,34,.97);box-shadow: 0 0 0 1.5px rgba(255,255,255,.3)}
+.p-casti > *{flex: 1 1 auto;display: flex;flex-direction: column;justify-content: center;min-height: 2.9em;padding: .3em .35em;color: #d3dde1;font-size: 1em;font-weight: 580;line-height: 1.2;text-align: center;text-decoration: none;white-space: nowrap}
 .p-casti > :is(:hover,.je-ted){color: #fff}
-.p-casti i{display: block;height: 3px;margin-top: .35rem;border-radius: 2px;background: linear-gradient(var(--svetlo) 0 0) 0 / calc(var(--hotovo,0) * 100%) 100% no-repeat rgba(255,255,255,.25)}
+.p-casti i{display: block;height: .22em;min-height: 3px;margin-top: .35em;border-radius: 2px;background: linear-gradient(var(--svetlo) 0 0) 0 / calc(var(--hotovo,0) * 100%) 100% no-repeat rgba(255,255,255,.25)}
 .p-zavrit{display: none}
-.je-otevrena .p-zavrit{display: inline-flex;align-items: center;justify-content: center;gap: .6rem;flex: none;min-height: 3.25rem;padding: 0 1.2rem;border-radius: .6rem;background: rgba(14,27,34,.97);color: #fff;font-weight: 620;transition: background-color .25s}
-.p-zavrit:hover{background: var(--modra) !important}
+.je-otevrena .p-zavrit{display: inline-flex;align-items: center;justify-content: center;gap: .55em;flex: none;min-height: 3.4em;padding: 0 1.35em;border-radius: .6em;background: #fff;color: var(--noc);font-weight: 700;box-shadow: 0 .5em 1.6em -.5em rgba(0,0,0,.6);transition: background-color .25s,color .25s}
+.p-zavrit i{font-size: 1.4em}
+.je-svetlo:not(.je-drive) .p-zavrit{background: var(--noc);color: #fff}
+.pribeh.pribeh .p-zavrit:hover{background: var(--svetlo);color: var(--noc)}
 .no-js [data-prezentace],.pribeh:not(.je-js) [data-prezentace]{display: none}
 .p-hrat{gap: .7rem;white-space: nowrap}
 .p-hrat small{font-size: .88em;font-weight: 500;opacity: .85}
@@ -1156,13 +1162,25 @@ main .pribeh.pribeh h1{font-size: clamp(2.7rem,5.9vw,5.6rem)}
 .uz-videl .p-hero .p-cta .d-tl-2{background: var(--modra);box-shadow: none;color: #fff}
 .uz-videl .p-hero .p-hrat{background: rgba(14,27,34,.55);box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5)}
 .p-rizeni{display: none}
-.je-otevrena .p-rizeni{position: absolute;z-index: 4;right: var(--okraj);bottom: calc(1.25rem + env(safe-area-inset-bottom,0px));display: flex;gap: .3rem;padding: .3rem;border-radius: .7rem;background: rgba(14,27,34,.97);color: #fff}
-.p-rizeni button{display: inline-flex;align-items: center;justify-content: center;gap: .65rem;min-width: 3.1rem;min-height: 3rem;border-radius: .5rem;font-weight: 620;transition: background-color .25s,opacity .25s}
-.p-rizeni [data-hrat]{width: 8.6rem;background: rgba(255,255,255,.12)}
+:is(.je-otevrena,.je-dohrana) .p-rizeni{position: absolute;z-index: 4;right: min(var(--okraj),10vw);bottom: calc(1.25em + env(safe-area-inset-bottom,0px));display: flex;gap: .4em;padding: .4em;border-radius: .9em;background: rgba(14,27,34,.97);color: #fff;font-size: var(--ovl);box-shadow: 0 0 0 1.5px rgba(255,255,255,.38),0 .9em 2.4em -.7em rgba(0,0,0,.7)}
+.p-rizeni button{display: inline-flex;align-items: center;justify-content: center;gap: .65em;min-width: 3.8em;min-height: 3.3em;border-radius: .6em;background: rgba(255,255,255,.15);font-weight: 700;white-space: nowrap;transition: background-color .25s,opacity .25s}
 .p-rizeni button:hover{background: var(--modra)}
+.p-rizeni [data-krok] i{font-size: 1.35em}
+.p-rizeni [data-hrat]{min-width: 9.4em;padding: 0 1.3em;background: var(--svetlo);color: var(--noc)}
+.p-rizeni [data-hrat]:hover{background: #ffd992}
+.p-rizeni .ik-hrat{width: 1em;height: 1.15em}
 .p-rizeni [data-krok="-1"] i{rotate: 90deg}
 .p-rizeni [data-krok="1"] i{rotate: -90deg}
-.p-rizeni button:disabled{opacity: .3;pointer-events: none}
+.p-rizeni button:disabled{opacity: .35;pointer-events: none}
+.je-dohrana .p-rizeni{right: max(min(var(--okraj),10vw),6.5rem)}
+.p-rizeni [data-dal],.je-dohrana .p-rizeni [data-krok]{display: none}
+.je-dohrana .p-rizeni [data-dal]{display: inline-flex;padding: 0 1.3em}
+.je-dohrana [data-dal] i{animation: dal-kyv 1.8s ease-in-out infinite}
+@keyframes dal-kyv{50%{transform: translateY(.25em)}
+}
+.po-prezentaci #hdr{animation: hlava-sjede .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes hlava-sjede{from{transform: translateY(-100%);opacity: 0}
+}
 .hraje .p-rizeni .ik-hrat{clip-path: polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
 .p-okno > canvas,.p-plakat img,.p-obr img{position: absolute;inset: 0;width: 100%;height: 100%;object-fit: cover}
 .p-okno > canvas{opacity: 0;transition: opacity .6s ease}
@@ -1174,7 +1192,7 @@ main .pribeh.pribeh h1{font-size: clamp(2.7rem,5.9vw,5.6rem)}
 }
 .p-prolnuti{opacity: 1;transition: opacity .55s ease !important;pointer-events: none}
 .p-obrazky{display: none}
-.je-otevrena:not(.je-3d) .p-obrazky{display: block}
+:is(.je-otevrena,.je-dohrana):not(.je-3d) .p-obrazky{display: block}
 .p-obr{opacity: 0;transition: opacity .7s ease}
 .p-obr.je-ted{opacity: 1}
 @property --text-v{syntax: '<length>';inherits: true;initial-value: 190px}
@@ -1188,7 +1206,7 @@ main .pribeh.pribeh h1{font-size: clamp(2.7rem,5.9vw,5.6rem)}
 .s-koje{background: radial-gradient(ellipse 29rem 19rem at calc(var(--okraj) + 11rem) 13rem,rgba(247,244,238,.85) 40%,rgba(247,244,238,0))}
 [data-misto="chodba"] .s-chodba,.je-drive .s-chodba,[data-misto="model"]:not(.je-svetlo) .s-model,[data-misto="model"].je-svetlo:not(.t-zadny) .s-svetly,.t-konec:not(.je-drive) .s-koje{opacity: 1}
 .p-texty{position: absolute;inset: 0;z-index: 2;pointer-events: none}
-.p-zastavka{position: absolute;left: var(--okraj);top: 5.9rem;width: min(47rem,54vw);visibility: hidden;transition: visibility 0s .25s}
+.p-zastavka{position: absolute;left: var(--okraj);top: calc(1.7rem + 4.2 * var(--ovl));width: min(47rem,54vw);visibility: hidden;transition: visibility 0s .25s}
 .p-zastavka.je-ted{visibility: visible;transition-delay: 0s}
 .p-uzka{width: min(31rem,38vw)}
 .p-konec{width: min(29rem,35vw)}
@@ -1224,6 +1242,7 @@ main .pribeh.pribeh h1{font-size: 2.1rem}
 main .pribeh.pribeh h2{font-size: 1.35rem}
 .p-pas{top: 4.2rem}
 .je-otevrena .p-pas{top: .6rem}
+:is(.je-otevrena,.je-dohrana) .p-rizeni{bottom: .6rem;font-size: .92rem}
 .p-zastavka{top: 4.6rem;width: 44vw}
 .p-hero{top: 8.2rem;width: 54vw;translate: none}
 .p-hrat small,.p-dny span{display: none}
@@ -1254,20 +1273,23 @@ main .pribeh.pribeh h2{font-size: clamp(1.6rem,7.3vw,3rem)}
 .p-cisla{margin-top: .9rem;gap: 1.1rem}
 .p-konec .p-cta{margin-top: 1rem;flex-wrap: nowrap}
 .p-konec .p-cta .d-tl{flex: 1 1 auto;padding: 0 1rem}
-.je-otevrena .p-rizeni{left: var(--okraj);bottom: calc(.9rem + env(safe-area-inset-bottom,0px))}
+:is(.je-otevrena,.je-dohrana) .p-rizeni{left: var(--okraj);right: var(--okraj);bottom: calc(.9rem + env(safe-area-inset-bottom,0px))}
 .p-rizeni button{flex: 1 1 4rem}
 .p-rizeni [data-hrat]{flex: 2 1 9rem}
+.je-dohrana .p-rizeni :is([data-hrat],[data-dal]){flex: 1 1 auto;min-width: 0;padding: 0 .7em}
 }
 @media (max-width: 899px){.p-pas{left: .5rem;right: .5rem;top: 4.6rem;gap: .35rem}
-.je-otevrena .p-pas{top: calc(.5rem + env(safe-area-inset-top,0px))}
+.je-otevrena .p-pas{top: calc(.5rem + env(safe-area-inset-top,0px));right: .5rem}
 .p-casti{flex: 1 1 auto;gap: 0;padding: .1rem .3rem}
-.p-casti > *{min-width: 0;min-height: 3rem;padding: .3rem .2rem;font-size: .86rem;letter-spacing: -.01em}
+.p-casti > *{min-width: 0;min-height: 3rem;padding: .3rem .4rem;font-size: .95rem}
 .p-zavrit span{display: none}
-.je-otevrena .p-zavrit{width: 3.1rem;min-height: 3.1rem;padding: 0;font-size: 1.25rem}
+.je-otevrena .p-zavrit{width: 3.4rem;min-height: 3.4rem;padding: 0;font-size: 1.15rem}
 .p-popisek b{font-size: .92rem;padding: .36rem .65rem .4rem}
 .uz-videl .p-hero .p-cta{flex-flow: column-reverse}
 }
-@media (max-width: 767px){ .pribeh:not(.jen-okno){height: calc(100vh - 7.5rem)}
+@media (max-width: 767px){ .je-dohrana{--dole: calc(5.6rem + var(--lista,65px))}
+.pribeh.je-dohrana .p-rizeni{bottom: calc(.9rem + var(--lista,65px))}
+.pribeh:not(.jen-okno){height: calc(100vh - 7.5rem)}
 @supports (height: 1svh){.pribeh:not(.jen-okno){height: calc(100svh - 7.5rem)}
 }
 .d-tl.p-hrat{padding: 0 .8rem;gap: .55rem}
@@ -1327,7 +1349,18 @@ main .pribeh.pribeh h2{font-size: clamp(1.6rem,7.3vw,3rem)}
 @media (max-width: 359px){.p-hero .p-hrat,.uz-videl .p-hero .p-hrat{font-size: 1rem}
 }
 @media (prefers-reduced-motion: reduce){.p-hrat::after{display: none}
-.p-hrat-kruh{animation: none}
+.p-hrat-kruh,.je-dohrana [data-dal] i,.po-prezentaci #hdr{animation: none}
+}
+@media (max-width: 359px){.je-dohrana .p-rizeni{font-size: .88rem}
+}
+@media (min-aspect-ratio: 1001/1000){.je-dohrana .p-zastavka{top: max(1.7rem + 4.2 * var(--ovl),5.9rem + var(--pruh))}
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1001/1000){.pribeh.pribeh.je-dohrana{min-height: 22rem}
+.je-dohrana .p-konec :is(.p-cisla,.p-cta){margin-top: .6rem}
+}
+@media (max-width: 767px) and (max-height: 520px) and (min-aspect-ratio: 1001/1000){.pribeh.pribeh.je-dohrana{min-height: 31rem}
+}
+@media (max-width: 620px) and (max-height: 520px) and (min-aspect-ratio: 1001/1000){.pribeh.pribeh.je-dohrana{min-height: 38.5rem}
 }
 .old{border-bottom: 0;cursor: auto}
 .doma > footer,.web > footer{background: #0a151b}
